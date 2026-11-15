@@ -56,16 +56,16 @@
         yourSuffering: {
           number: "01",
           capsuleTitle: "YSIITU",
-          mediaState: "In development",
+          mediaState: "Released",
           kicker: "Independent project / Unity",
           title: "Your Suffering Is Important to Us",
           description:
-            "An incremental management game I'm developing, set in a bureaucratic version of Hell. Its systems centre on managing imployees, processing petty sinners and automating absurd punishments as part of a corporate hierarchy.",
-          state: "In development",
+            "An incremental management game I developed, set in a bureaucratic version of Hell. Its systems centre on managing imployees, processing petty sinners and automating absurd punishments as part of a corporate hierarchy.",
+          state: "Released 9 November 2026",
           context: "Independent project",
           technology: "Unity",
-          action: "More information forthcoming",
-          steamState: "In development",
+          action: "Steam page",
+          steamState: "Released 9 November 2026",
           destination: "Steam",
           steamAction: "Steam page",
           steamAriaLabel:
@@ -73,7 +73,7 @@
           steamArtAlt:
             "Your Suffering Is Important to Us official Steam artwork",
           artAlt:
-            "Development slate for Your Suffering Is Important to Us",
+            "Your Suffering Is Important to Us official game artwork",
         },
         heavyWake: {
           number: "02",

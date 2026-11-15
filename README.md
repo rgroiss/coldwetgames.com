@@ -34,7 +34,7 @@ Browser checks should cover 320px, 390px, 768px, 1280px and 1440px layouts; keyb
 
 All visible copy, metadata, image alternatives and control labels live in `localization.js`. Bind text using `data-i18n` and attributes using `data-i18n-attr`. English is currently the only dictionary; unknown document languages fall back to English. Keep information in the DOM, outside the decorative canvas. After editing `meta.title` or `meta.description`, run `node scripts/sync-metadata.mjs` and commit the updated HTML. This keeps the static title, description, OpenGraph and Twitter metadata available to crawlers and link previews using the same localisation source.
 
-YSIITU's artwork, development status and informational Steam links are static. The featured hero action links to its portfolio entry; external project references have no campaign tracking. The older Steam-publication scripts and status JSON remain in the repository for historical compatibility; the page does not load or poll them.
+YSIITU's artwork, release status and informational Steam links are static. The game was released on 9 November 2026, as listed on its [Steam page](https://store.steampowered.com/app/5017960/Your_Suffering_Is_Important_to_Us/). Its release labels and description live in `localization.js`. The featured hero action links to its portfolio entry; external project references have no campaign tracking. The older Steam-publication scripts and status JSON remain in the repository for historical compatibility; the page does not load or poll them.
 
 ## Motion and rendering
 
