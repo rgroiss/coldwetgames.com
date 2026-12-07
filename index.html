@@ -15,7 +15,7 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="preload" href="assets/fonts/barlow-condensed-800-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="styles.css?v=screening-room-4" />
+  <link rel="stylesheet" href="styles.css?v=screening-room-5" />
   <script src="localization.js?v=screening-room-4" defer></script>
   <script src="gallery.js?v=screening-room-4" defer></script>
 </head>
@@ -23,7 +23,7 @@
   <a class="skip-link" href="#work" data-i18n="accessibility.skipToWork"></a>
   <header class="masthead wrap" id="top">
     <div>
-      <h1 id="portfolio-name"><a href="#top" data-i18n="brand.headerName"></a></h1>
+      <h1 id="portfolio-name" data-i18n="brand.headerName"></h1>
       <p class="byline" data-i18n="brand.byline"></p>
     </div>
     <nav data-i18n-attr="aria-label:navigation.label">
@@ -61,20 +61,30 @@
       </div>
       <ol class="posters">
         <li><button class="poster" type="button" aria-expanded="true" aria-controls="project-cat-mafia">
-          <img src="assets/projects/cat-mafia-pizzeria.webp" width="1078" height="675" alt="" />
-          <span data-i18n="projects.catMafia.title"></span>
+          <span class="poster-art" aria-hidden="true">
+            <img src="assets/projects/cat-mafia-pizzeria.webp" width="1078" height="675" alt="" />
+            <b class="poster-wordmark" data-i18n="projects.catMafia.title"></b>
+          </span>
+          <span class="poster-caption" data-i18n="projects.catMafia.title"></span>
         </button></li>
         <li><button class="poster" type="button" aria-expanded="false" aria-controls="project-ysiitu">
-          <img src="assets/projects/ysiitu-steam-header-a04dc0e0.jpg" width="460" height="215" alt="" />
-          <span data-i18n="projects.yourSuffering.title"></span>
+          <span class="poster-art" aria-hidden="true">
+            <img src="assets/projects/ysiitu-steam-header-a04dc0e0.jpg" width="460" height="215" alt="" />
+          </span>
+          <span class="poster-caption" data-i18n="projects.yourSuffering.title"></span>
         </button></li>
         <li><button class="poster" type="button" aria-expanded="false" aria-controls="project-heavy-wake">
-          <img src="assets/projects/heavy-wake.jpg" width="1438" height="810" alt="" />
-          <span data-i18n="projects.heavyWake.title"></span>
+          <span class="poster-art" aria-hidden="true">
+            <img src="assets/projects/heavy-wake.jpg" width="1438" height="810" alt="" />
+            <img class="poster-logo" src="assets/projects/heavy-wake-logo.png" width="640" height="360" alt="" />
+          </span>
+          <span class="poster-caption" data-i18n="projects.heavyWake.title"></span>
         </button></li>
         <li><button class="poster" type="button" aria-expanded="false" aria-controls="project-uberdose">
-          <img src="assets/projects/uberdose.jpg" width="840" height="351" alt="" />
-          <span data-i18n="projects.uberDose.title"></span>
+          <span class="poster-art" aria-hidden="true">
+            <img src="assets/projects/uberdose.jpg" width="840" height="351" alt="" />
+          </span>
+          <span class="poster-caption" data-i18n="projects.uberDose.title"></span>
         </button></li>
       </ol>
 

@@ -15,6 +15,7 @@
 | Roman Groiss portrait | User-provided, Roman Groiss | Existing JPEG; CSS monochrome treatment and responsive crop |
 | YSIITU official header | [Studio Steam listing](https://store.steampowered.com/app/5017960/Your_Suffering_Is_Important_to_Us/) | Official 460 × 215 header used in the poster shelf and project detail |
 | Heavy Wake environment | User-provided, Cold and Wet Studios | Existing forest artwork used on the game shelf |
+| Heavy Wake logo | Official Steam library logo from the local cache for app 4235660 | Original transparent PNG centred over the forest thumbnail |
 | Heavy Wake official header | [Studio Steam listing](https://store.steampowered.com/app/4235660/Heavy_Wake/) | Existing 460 × 215 capsule, unchanged |
 | UBER//DOSE artwork | User-provided student-project material | Existing JPEG, unchanged; exact artwork credit remains unrecorded |
 | Project facts and copy | Existing localisation dictionary and owner corrections | Preserved without factual additions |

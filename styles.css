@@ -106,15 +106,25 @@ html[data-motion="on"] .feature-still { transform: translate(var(--shift-x, 0px)
 .rotation-toggle[aria-pressed="true"] i { width: 9px; height: 11px; border-block: 0; border-inline: 3px solid currentColor; }
 .posters { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--column-gap); margin-top: 1.5rem; }
 .poster { display: block; width: 100%; padding: 0; border: 0; border-radius: .375rem; background: transparent; text-align: left; }
-.poster img { display: block; width: 100%; aspect-ratio: 2 / 1; object-fit: cover; border-radius: .375rem; }
-.poster[aria-expanded="true"] img { outline: 2px solid var(--peach); outline-offset: 3px; }
-.poster span { display: grid; grid-template-columns: 1fr auto; align-items: start; gap: .5rem; margin-top: .875rem; font-size: clamp(.9375rem, 1.4vw, 1.25rem); font-weight: 600; line-height: 1.25; letter-spacing: -.02em; text-wrap: balance; }
-.poster span::after { content: ""; width: .44rem; height: .44rem; margin: .28em .25rem 0 0; border: solid var(--muted); border-width: 0 1.5px 1.5px 0; transform: rotate(45deg); }
-.poster[aria-expanded="true"] span { color: var(--peach); }
-.poster[aria-expanded="true"] span::after { transform: translateY(.2em) rotate(225deg); border-color: currentColor; }
-html[data-motion="on"] :is(.poster img, .film-button, .rotation-toggle), html[data-motion="on"] .poster span::after { transition: transform 150ms var(--ease), background-color 110ms, filter 150ms; }
+.poster-art {
+  position: relative; isolation: isolate; display: grid; place-items: center;
+  aspect-ratio: 2 / 1; border-radius: inherit; container-type: inline-size;
+}
+.poster-art > img:first-child { position: absolute; z-index: -1; inset: 0; width: 100%; height: 100%; object-fit: cover; border-radius: inherit; }
+.poster-logo { width: 82%; height: 84%; object-fit: contain; }
+.poster-wordmark {
+  color: #ffedcc; font: 700 clamp(1.25rem, 15cqi, 3.25rem)/1 var(--game);
+  letter-spacing: -.045em; text-transform: uppercase; text-align: center;
+  text-shadow: 0 2px 3px #20140e, 0 3px 12px #160c08;
+}
+.poster[aria-expanded="true"] .poster-art { outline: 2px solid var(--peach); outline-offset: 3px; }
+.poster-caption { display: grid; grid-template-columns: 1fr auto; align-items: start; gap: .5rem; margin-top: .875rem; font-size: clamp(.9375rem, 1.4vw, 1.25rem); font-weight: 600; line-height: 1.25; letter-spacing: -.02em; text-wrap: balance; }
+.poster-caption::after { content: ""; width: .44rem; height: .44rem; margin: .28em .25rem 0 0; border: solid var(--muted); border-width: 0 1.5px 1.5px 0; transform: rotate(45deg); }
+.poster[aria-expanded="true"] .poster-caption { color: var(--peach); }
+.poster[aria-expanded="true"] .poster-caption::after { transform: translateY(.2em) rotate(225deg); border-color: currentColor; }
+html[data-motion="on"] :is(.poster-art, .film-button, .rotation-toggle), html[data-motion="on"] .poster-caption::after { transition: transform 150ms var(--ease), background-color 110ms, filter 150ms; }
 @media (hover: hover) and (pointer: fine) {
-  html[data-motion="on"] .poster:hover img { transform: translateY(-3px); filter: brightness(1.08); }
+  html[data-motion="on"] .poster:hover .poster-art { transform: translateY(-3px); filter: brightness(1.08); }
 }
 html[data-motion="on"] :is(.film-button, .rotation-toggle):active { transform: scale(.96); }
 .detail { display: grid; grid-template-columns: minmax(0,.85fr) minmax(0,1.2fr); align-items: center; min-height: var(--detail-floor, 0px); gap: clamp(1.5rem, 4vw, 4rem); margin-top: clamp(1.5rem, 3vw, 2.5rem); padding: clamp(1.25rem, 4vw, 3.5rem); border-radius: .75rem; background: #211e22; }
@@ -205,7 +215,7 @@ html[data-motion="on"] .motion-toggle i::after { transition: transform 110ms var
   .hook { font-size: 1rem; max-width: 32ch; margin-top: clamp(2rem, 9.5vw, 3.25rem); }
   .film-button { margin-top: 1rem; min-width: 7rem; }
   .posters { margin-top: 1.25rem; }
-  .poster span { margin-top: .75rem; }
+  .poster-caption { margin-top: .75rem; }
   .about, .contact { grid-template-columns: minmax(0, 1fr) auto; gap: .75rem 1rem; }
   .about-person { grid-column: 1 / -1; }
   .email { grid-column: 1 / -1; grid-row: 2; }
