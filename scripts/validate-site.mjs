@@ -10,7 +10,6 @@ const html = read("index.html");
 const localization = read("localization.js");
 const styles = read("styles.css");
 const gallery = read("gallery.js");
-const scene = read("scene.mjs");
 const lava = read("lava.mjs");
 const steamProject = read("steam-project.js");
 const steamSync = read("scripts/sync-steam-project.mjs");
@@ -78,7 +77,6 @@ const localReferences = [
   ...html.matchAll(/data-steam-status="([^"]+)"/g),
   ...styles.matchAll(/url\("([^"]+)"\)/g),
   ...gallery.matchAll(/import\('([^']+)'\)/g),
-  ...scene.matchAll(/from '([^']+)'/g),
 ]
   .map(([, reference]) => reference)
   .filter(
@@ -118,7 +116,6 @@ const replacementArtifacts = /(?:Â|Ã|â€|ï¿½)/;
   ["scripts/sync-steam-project.mjs", steamSync],
   ["styles.css", styles],
   ["gallery.js", gallery],
-  ["scene.mjs", scene],
   ["lava.mjs", lava],
 ].forEach(([path, contents]) => {
   if (replacementArtifacts.test(contents)) {
@@ -139,47 +136,60 @@ if (messageFor("projects.uberDose.title") !== "UBER//DOSE") {
 }
 
 // Structural contracts: effects must never become the only route to content.
-for (const id of ["work", "about", "contact"]) {
+for (const id of ["work", "about", "contact", "project-cat-mafia", "project-ysiitu"]) {
   if (!html.includes(`id="${id}"`)) errors.push(`Missing public section anchor: ${id}`);
 }
 for (const key of [
+  "projects.catMafia.description", "projects.catMafia.state", "projects.catMafia.qualifier",
   "projects.yourSuffering.description", "projects.yourSuffering.steamState",
   "projects.heavyWake.description", "projects.heavyWake.state",
-  "projects.uberDose.description", "projects.uberDose.role", "projects.uberDose.context",
-  "hero.status", "about.intro", "footer.email",
+  "projects.uberDose.role", "projects.uberDose.context",
+  "brand.byline", "about.intro", "footer.email",
 ]) {
   if (!textKeys.includes(key)) errors.push(`Required portfolio information is not displayed: ${key}`);
 }
 const projectTitles = [...html.matchAll(/<h3[^>]+data-i18n="([^"]+)"/g)].map(([, key]) => key);
-if (projectTitles.join(",") !== "projects.yourSuffering.title,projects.heavyWake.title,projects.uberDose.title") {
+if (projectTitles.join(",") !== "projects.catMafia.title,projects.yourSuffering.title,projects.heavyWake.title,projects.uberDose.title") {
   errors.push("Game order or accessible project titles have changed.");
 }
 if (!html.includes('aria-pressed="false"') || !attributeKeys.includes("motion.label")) {
   errors.push("Motion control must expose a localised accessible name and its state.");
 }
-for (const key of ["motion.label", "motion.on", "motion.off", "motion.hint", "hero.drag"]) {
+for (const key of ["motion.label", "motion.hint", "film.preview", "film.pause", "film.unavailable", "film.description"]) {
   if (!localizationKeys.includes(key)) errors.push(`Missing localised interaction label: ${key}`);
 }
-if (!html.includes('<canvas class="art-stage__canvas" aria-hidden="true"')) {
-  errors.push("Decorative canvas must be excluded from the accessibility tree.");
+if (!html.includes('href="#project-cat-mafia"') || !attributeKeys.includes("projects.catMafia.portraitAlt") || !attributeKeys.includes("projects.catMafia.raidAlt")) {
+  errors.push("The featured project must link to the Cat Mafia entry and both game images must have localised alternatives.");
+}
+const disclosures = [...html.matchAll(/<button\b[^>]*aria-controls="(project-[^"]+)"/g)].map(([, id]) => id);
+const panels = [...html.matchAll(/<article\b[^>]*id="(project-[^"]+)"/g)].map(([, id]) => id);
+if (disclosures.length !== 4 || new Set(disclosures).size !== 4 || panels.join(",") !== disclosures.join(",")) {
+  errors.push("Each game poster must control its own project entry in catalogue order.");
+}
+const expandedPosters = [...html.matchAll(/<button\b(?=[^>]*aria-expanded="true")[^>]*aria-controls="(project-[^"]+)"/g)].map(([, id]) => id);
+const openPanels = [...html.matchAll(/<article\b(?![^>]*\bhidden\b)[^>]*id="(project-[^"]+)"/g)].map(([, id]) => id);
+if (expandedPosters.join(",") !== disclosures[0] || openPanels.join(",") !== disclosures[0]) {
+  errors.push("The first poster and its project entry must start expanded together.");
+}
+if (!/<video\b[^>]*preload="none"[^>]*data-src="assets\/projects\/cat-mafia-raid\.mp4"/.test(html)) {
+  errors.push("The featured raid must use the local clip and load on request.");
 }
 if ([...html.matchAll(/<canvas\b([^>]*)>/g)].some(([, attributes]) => !attributes.includes('aria-hidden="true"'))) {
   errors.push("All decorative canvases must be hidden from assistive technology.");
 }
-for (const asset of ["lava-still.png", "print-grain.png"]) {
+for (const asset of ["lava-still.png", "print-grain.png", "cat-mafia-paws.png"]) {
   const file = resolve(repositoryRoot, "assets/textures", asset);
   if (!existsSync(file)) { errors.push(`Missing static texture fallback: ${asset}`); continue; }
   const data = readFileSync(file);
   if (data.subarray(0, 8).toString("hex") !== "89504e470d0a1a0a") errors.push(`Invalid PNG texture: ${asset}`);
 }
 for (const asset of [
-  "assets/vendor/three/three.core.min.js", "assets/vendor/three/LICENSE",
-  "assets/fonts/BarlowCondensed-OFL.txt", "assets/fonts/SpaceGrotesk-OFL.txt",
+  "assets/fonts/BarlowCondensed-OFL.txt", "assets/fonts/SpaceGrotesk-OFL.txt", "assets/fonts/BalsamiqSans-OFL.txt",
 ]) {
   if (!existsSync(resolve(repositoryRoot, asset))) errors.push(`Missing dependency or licence: ${asset}`);
 }
 const projectLinks = [...html.matchAll(/href="(https:\/\/store\.steampowered\.com\/app\/5017960\/[^\"]+)"/g)];
-if (projectLinks.length < 2 || projectLinks.some(([, href]) =>
+if (projectLinks.length < 1 || projectLinks.some(([, href]) =>
   href !== "https://store.steampowered.com/app/5017960/Your_Suffering_Is_Important_to_Us/"
 )) errors.push("YSIITU references must retain the project URL without campaign tracking.");
 

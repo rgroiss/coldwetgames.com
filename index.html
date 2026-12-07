@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="theme-color" content="#111113" />
+  <meta name="theme-color" content="#171518" />
   <meta name="description" content="Personal portfolio of Roman Groiss, a game developer from Austria. Selected games, student projects and development work." data-i18n-attr="content:meta.description" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Roman Groiss – Game Developer Portfolio" data-i18n-attr="content:meta.title" />
@@ -12,126 +12,127 @@
   <meta name="twitter:title" content="Roman Groiss – Game Developer Portfolio" data-i18n-attr="content:meta.title" />
   <meta name="twitter:description" content="Personal portfolio of Roman Groiss, a game developer from Austria. Selected games, student projects and development work." data-i18n-attr="content:meta.description" />
   <title data-i18n="meta.title">Roman Groiss – Game Developer Portfolio</title>
-  <link rel="icon" href="assets/cold-and-wet-mountain-clean.png" type="image/png" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="preload" href="assets/fonts/barlow-condensed-800-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="styles.css?v=hero-shape-1" />
-  <script src="localization.js?v=portfolio-1" defer></script>
-  <script src="assets/vendor/gsap/gsap.min.js" defer></script>
-  <script src="assets/vendor/gsap/ScrollTrigger.min.js" defer></script>
-  <script src="gallery.js?v=art-direction-1" defer></script>
+  <link rel="stylesheet" href="styles.css?v=screening-room-4" />
+  <script src="localization.js?v=screening-room-4" defer></script>
+  <script src="gallery.js?v=screening-room-4" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#work" data-i18n="accessibility.skipToWork"></a>
-  <div id="top" class="site-frame">
-    <header class="site-header">
-      <a class="wordmark" href="#top" data-i18n-attr="aria-label:brand.homeLabel">
-        <img src="assets/cold-and-wet-mountain-clean.png" alt="" width="763" height="596" />
-        <span data-i18n="brand.headerName"></span>
-      </a>
-      <nav class="site-nav" data-i18n-attr="aria-label:navigation.label">
-        <a href="#work" data-i18n="navigation.work"></a>
-        <a href="#about" data-i18n="navigation.about"></a>
-        <a href="#contact" data-i18n="navigation.contact"></a>
-      </nav>
-      <button class="motion-toggle" type="button" aria-pressed="false" data-i18n-attr="aria-label:motion.label,title:motion.hint" hidden>
-        <span class="motion-toggle__icon" aria-hidden="true"><i></i><i></i></span>
-        <span data-i18n="motion.label"></span>
-        <span data-motion-on data-i18n="motion.on" hidden></span>
-        <span data-motion-off data-i18n="motion.off"></span>
-      </button>
-    </header>
+  <header class="masthead wrap" id="top">
+    <div>
+      <h1 id="portfolio-name"><a href="#top" data-i18n="brand.headerName"></a></h1>
+      <p class="byline" data-i18n="brand.byline"></p>
+    </div>
+    <nav data-i18n-attr="aria-label:navigation.label">
+      <a href="#work" data-i18n="navigation.work"></a>
+      <a href="#about" data-i18n="navigation.about"></a>
+      <a href="#contact" data-i18n="navigation.contact"></a>
+    </nav>
+  </header>
 
-    <main>
-      <section class="hero" aria-labelledby="portfolio-name">
-        <div class="hero__copy">
-          <p class="eyebrow hero__eyebrow"><span data-i18n="hero.eyebrow"></span></p>
-          <h1 id="portfolio-name" class="hero__title"><span data-i18n="hero.titleMain"></span> <span class="hero__title-accent" data-i18n="hero.titleAccent"></span></h1>
-          <div class="hero__intro"><span class="hero__paperwork" aria-hidden="true"></span><p data-i18n="hero.intro"></p></div>
-          <a class="hero__explore" href="#work"><span data-i18n="hero.explore"></span><svg class="arrow arrow--down" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12H20M12 4L20 12L12 20" /></svg></a>
+  <main>
+    <section class="feature" aria-labelledby="featured-title">
+      <div class="feature-media">
+        <img class="feature-still" src="assets/projects/cat-mafia-nacho.webp" width="726" height="536" fetchpriority="high" alt="" data-i18n-attr="alt:projects.catMafia.portraitAlt" />
+        <video id="raid-film" preload="none" muted playsinline aria-hidden="true" data-src="assets/projects/cat-mafia-raid.mp4" data-i18n-attr="aria-label:film.description"></video>
+      </div>
+      <div class="wrap">
+        <div class="feature-copy">
+          <h2 id="featured-title"><a href="#project-cat-mafia" data-i18n="projects.catMafia.title" data-i18n-attr="aria-label:hero.projectAriaLabel"></a></h2>
+          <p class="working-title" data-i18n="projects.catMafia.qualifier"></p>
+          <p class="hook" data-i18n="projects.catMafia.hook"></p>
+          <button class="film-button" type="button" aria-controls="raid-film" data-state="preview">
+            <i aria-hidden="true"></i>
+            <span data-film-label="preview" data-i18n="film.preview"></span>
+            <span data-film-label="pause" data-i18n="film.pause" hidden></span>
+          </button>
+          <p class="film-error" role="status" data-i18n="film.unavailable" hidden></p>
         </div>
-        <div class="hero__exhibit">
-          <div class="exhibit-label"><span data-i18n="hero.featured"></span><span data-i18n="projects.yourSuffering.number"></span></div>
-          <div class="art-stage" data-art-stage>
-            <div class="lava-field lava-field--hero" data-lava-field aria-hidden="true"><canvas aria-hidden="true"></canvas></div>
-            <div class="art-stage__fallback"><div class="art-stage__frame"><img src="assets/projects/ysiitu-steam-header-a04dc0e0.jpg" alt="" width="460" height="215" fetchpriority="high" data-i18n-attr="alt:projects.yourSuffering.steamArtAlt" /></div></div>
-            <canvas class="art-stage__canvas" aria-hidden="true"></canvas>
-            <span class="art-stage__hint" data-drag-hint data-i18n="hero.drag" hidden></span>
+      </div>
+    </section>
+
+    <section class="library wrap" id="work" aria-labelledby="work-title">
+      <div class="library-heading">
+        <h2 id="work-title" data-i18n="navigation.work"></h2>
+        <button class="rotation-toggle" type="button" aria-pressed="true" data-i18n-attr="aria-label:work.rotation,title:work.rotation" hidden><i aria-hidden="true"></i></button>
+      </div>
+      <ol class="posters">
+        <li><button class="poster" type="button" aria-expanded="true" aria-controls="project-cat-mafia">
+          <img src="assets/projects/cat-mafia-pizzeria.webp" width="1078" height="675" alt="" />
+          <span data-i18n="projects.catMafia.title"></span>
+        </button></li>
+        <li><button class="poster" type="button" aria-expanded="false" aria-controls="project-ysiitu">
+          <img src="assets/projects/ysiitu-steam-header-a04dc0e0.jpg" width="460" height="215" alt="" />
+          <span data-i18n="projects.yourSuffering.title"></span>
+        </button></li>
+        <li><button class="poster" type="button" aria-expanded="false" aria-controls="project-heavy-wake">
+          <img src="assets/projects/heavy-wake.jpg" width="1438" height="810" alt="" />
+          <span data-i18n="projects.heavyWake.title"></span>
+        </button></li>
+        <li><button class="poster" type="button" aria-expanded="false" aria-controls="project-uberdose">
+          <img src="assets/projects/uberdose.jpg" width="840" height="351" alt="" />
+          <span data-i18n="projects.uberDose.title"></span>
+        </button></li>
+      </ol>
+
+      <article id="project-cat-mafia" class="detail detail-cat cat-sketch" aria-labelledby="project-title-cat-mafia cat-title-status" tabindex="-1">
+        <img class="detail-image cat-sketch" src="assets/projects/cat-mafia-pizzeria.webp" width="1078" height="675" loading="lazy" alt="" data-i18n-attr="alt:projects.catMafia.raidAlt" />
+        <div class="cat-copy">
+          <div class="cat-heading">
+            <h3 id="project-title-cat-mafia" data-i18n="projects.catMafia.title"></h3>
+            <p id="cat-title-status" class="working-title" data-i18n="projects.catMafia.qualifier"></p>
           </div>
-          <div class="hero__project">
-            <div><p class="eyebrow" data-i18n="projects.yourSuffering.steamState"></p><p class="hero__project-title" data-i18n="projects.yourSuffering.title"></p></div>
-            <a class="button button--lime" href="#project-ysiitu" data-i18n-attr="aria-label:hero.projectAriaLabel"><span data-i18n="hero.projectAction"></span><svg class="arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12H20M12 4L20 12L12 20" /></svg></a>
-          </div>
+          <p class="cat-description cat-sketch" data-i18n="projects.catMafia.description"></p>
+          <p class="facts"><span data-i18n="projects.catMafia.technology"></span> <span data-i18n-attr="data-separator:projects.labels.separator" data-i18n="projects.catMafia.state"></span></p>
         </div>
-        <div class="hero__bottom"><span data-i18n="hero.markCaption"></span><span class="hero__bottom-line" aria-hidden="true"></span><span data-i18n="hero.scroll"></span><svg class="arrow arrow--down" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12H20M12 4L20 12L12 20" /></svg></div>
-      </section>
+      </article>
+      <article id="project-ysiitu" class="detail detail-hell" aria-labelledby="project-title-ysiitu" tabindex="-1" hidden>
+        <div class="lava-field" data-lava-field aria-hidden="true"><canvas aria-hidden="true"></canvas></div>
+        <img class="detail-image" src="assets/projects/ysiitu-steam-header-a04dc0e0.jpg" width="460" height="215" loading="lazy" alt="" data-i18n-attr="alt:projects.yourSuffering.steamArtAlt" />
+        <div>
+          <h3 id="project-title-ysiitu" data-i18n="projects.yourSuffering.title"></h3>
+          <p data-i18n="projects.yourSuffering.description"></p>
+          <p class="facts"><span data-i18n="projects.yourSuffering.technology"></span> <span data-i18n-attr="data-separator:projects.labels.separator" data-i18n="projects.yourSuffering.steamState"></span></p>
+          <a class="store-link" href="https://store.steampowered.com/app/5017960/Your_Suffering_Is_Important_to_Us/" target="_blank" rel="noreferrer" data-i18n="projects.yourSuffering.steamAction" data-i18n-attr="aria-label:projects.yourSuffering.steamAriaLabel"></a>
+        </div>
+      </article>
+      <article id="project-heavy-wake" class="detail detail-wake" aria-labelledby="project-title-heavy-wake" tabindex="-1" hidden>
+        <img class="detail-image" src="assets/projects/heavy-wake-steam-header.jpg" width="460" height="215" loading="lazy" alt="" data-i18n-attr="alt:projects.heavyWake.artAlt" />
+        <div>
+          <h3 id="project-title-heavy-wake" data-i18n="projects.heavyWake.title"></h3>
+          <p data-i18n="projects.heavyWake.description"></p>
+          <p class="facts" data-i18n="projects.heavyWake.state"></p>
+          <a class="store-link" href="https://store.steampowered.com/app/4235660/Heavy_Wake/" target="_blank" rel="noreferrer" data-i18n="projects.heavyWake.action" data-i18n-attr="aria-label:projects.heavyWake.ariaLabel"></a>
+        </div>
+      </article>
+      <article id="project-uberdose" class="detail detail-dose" aria-labelledby="project-title-uberdose" tabindex="-1" hidden>
+        <img class="detail-image" src="assets/projects/uberdose.jpg" width="840" height="351" loading="lazy" alt="" data-i18n-attr="alt:projects.uberDose.artAlt" />
+        <div>
+          <h3 id="project-title-uberdose" data-i18n="projects.uberDose.title"></h3>
+          <p class="facts"><span data-i18n="projects.uberDose.context"></span> <span data-i18n-attr="data-separator:projects.labels.separator" data-i18n="projects.uberDose.role"></span></p>
+          <a class="store-link" href="https://camel-eon.itch.io/uberdose" target="_blank" rel="noreferrer" data-i18n="projects.uberDose.action" data-i18n-attr="aria-label:projects.uberDose.ariaLabel"></a>
+        </div>
+      </article>
+    </section>
 
-      <section class="work-section" id="work" aria-labelledby="work-title">
-        <header class="work-heading" data-reveal><div><p class="eyebrow" data-i18n="work.eyebrow"></p><h2 id="work-title" data-i18n="work.title"></h2></div><p data-i18n="work.intro"></p></header>
-        <ol class="project-list">
-          <li>
-            <article id="project-ysiitu" class="project project--hell" aria-labelledby="project-title-ysiitu">
-              <div class="lava-field lava-field--project" data-lava-field aria-hidden="true"><canvas aria-hidden="true"></canvas></div>
-              <div class="project__topline"><span class="project__number" data-i18n="projects.yourSuffering.number"></span><span data-i18n="projects.yourSuffering.kicker"></span><span class="project__badge" data-i18n="projects.yourSuffering.steamState"></span></div>
-              <div class="hell-layout">
-                <div class="project__copy" data-reveal>
-                  <h3 id="project-title-ysiitu" data-i18n="projects.yourSuffering.title"></h3>
-                  <p class="project__description" data-i18n="projects.yourSuffering.description"></p>
-                  <a class="project-reference" href="https://store.steampowered.com/app/5017960/Your_Suffering_Is_Important_to_Us/" target="_blank" rel="noreferrer" data-i18n-attr="aria-label:projects.yourSuffering.steamAriaLabel"><span data-i18n="projects.yourSuffering.steamAction"></span><svg class="arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12H20M12 4L20 12L12 20" /></svg></a>
-                </div>
-                <div class="hell-art" data-reveal>
-                  <div class="hell-art__type" aria-hidden="true" data-i18n="projects.yourSuffering.capsuleTitle"></div>
-                  <a class="art-link hell-art__image" href="https://store.steampowered.com/app/5017960/Your_Suffering_Is_Important_to_Us/" target="_blank" rel="noreferrer" data-i18n-attr="aria-label:projects.yourSuffering.steamAriaLabel"><img src="assets/projects/ysiitu-steam-header-a04dc0e0.jpg" alt="" width="460" height="215" loading="lazy" decoding="async" data-i18n-attr="alt:projects.yourSuffering.steamArtAlt" /></a>
-                  <span class="hell-art__stamp" data-i18n="projects.yourSuffering.mediaState"></span>
-                </div>
-              </div>
-              <dl class="project-facts"><div><dt data-i18n="projects.labels.state"></dt><dd data-i18n="projects.yourSuffering.steamState"></dd></div><div><dt data-i18n="projects.labels.context"></dt><dd data-i18n="projects.yourSuffering.context"></dd></div><div><dt data-i18n="projects.labels.technology"></dt><dd data-i18n="projects.yourSuffering.technology"></dd></div><div><dt data-i18n="projects.labels.destination"></dt><dd data-i18n="projects.yourSuffering.destination"></dd></div></dl>
-            </article>
-          </li>
-          <li>
-            <article class="project project--wake" aria-labelledby="project-title-heavy-wake">
-              <div class="project__topline"><span class="project__number" data-i18n="projects.heavyWake.number"></span><span data-i18n="projects.heavyWake.kicker"></span><span class="project__badge" data-i18n="projects.heavyWake.state"></span></div>
-              <div class="wake-art">
-                <img class="wake-art__landscape" src="assets/projects/heavy-wake.jpg" alt="" width="1438" height="810" loading="lazy" decoding="async" />
-                <h3 id="project-title-heavy-wake" data-i18n="projects.heavyWake.title" data-reveal></h3>
-                <a class="art-link wake-art__capsule" href="https://store.steampowered.com/app/4235660/Heavy_Wake/" target="_blank" rel="noreferrer" data-i18n-attr="aria-label:projects.heavyWake.ariaLabel"><img src="assets/projects/heavy-wake-steam-header.jpg" alt="" width="460" height="215" loading="lazy" decoding="async" data-i18n-attr="alt:projects.heavyWake.artAlt" /></a>
-              </div>
-              <div class="wake-details" data-reveal>
-                <p class="project__description" data-i18n="projects.heavyWake.description"></p>
-                <dl class="project-facts"><div><dt data-i18n="projects.labels.state"></dt><dd data-i18n="projects.heavyWake.state"></dd></div><div><dt data-i18n="projects.labels.destination"></dt><dd data-i18n="projects.heavyWake.destination"></dd></div></dl>
-                <a class="project-reference" href="https://store.steampowered.com/app/4235660/Heavy_Wake/" target="_blank" rel="noreferrer" data-i18n-attr="aria-label:projects.heavyWake.ariaLabel"><span data-i18n="projects.heavyWake.action"></span><svg class="arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12H20M12 4L20 12L12 20" /></svg></a>
-              </div>
-            </article>
-          </li>
-          <li>
-            <article class="project project--dose" aria-labelledby="project-title-uberdose">
-              <div class="project__topline"><span class="project__number" data-i18n="projects.uberDose.number"></span><span data-i18n="projects.uberDose.kicker"></span><span class="project__badge" data-i18n="projects.uberDose.destination"></span></div>
-              <div class="dose-layout">
-                <a class="art-link dose-art" href="https://camel-eon.itch.io/uberdose" target="_blank" rel="noreferrer" data-i18n-attr="aria-label:projects.uberDose.ariaLabel" data-reveal><img src="assets/projects/uberdose.jpg" alt="" width="840" height="351" loading="lazy" decoding="async" data-i18n-attr="alt:projects.uberDose.artAlt" /></a>
-                <div class="project__copy" data-reveal>
-                  <h3 id="project-title-uberdose" data-i18n="projects.uberDose.title"></h3>
-                  <p class="project__description" data-i18n="projects.uberDose.description"></p>
-                  <a class="project-reference" href="https://camel-eon.itch.io/uberdose" target="_blank" rel="noreferrer" data-i18n-attr="aria-label:projects.uberDose.ariaLabel"><span data-i18n="projects.uberDose.action"></span><svg class="arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12H20M12 4L20 12L12 20" /></svg></a>
-                </div>
-              </div>
-              <dl class="project-facts"><div><dt data-i18n="projects.labels.role"></dt><dd data-i18n="projects.uberDose.role"></dd></div><div><dt data-i18n="projects.labels.context"></dt><dd data-i18n="projects.uberDose.context"></dd></div><div><dt data-i18n="projects.labels.destination"></dt><dd data-i18n="projects.uberDose.destination"></dd></div></dl>
-            </article>
-          </li>
-        </ol>
-      </section>
+    <section class="about wrap" id="about" aria-labelledby="about-title">
+      <h2 id="about-title" data-i18n="navigation.about"></h2>
+      <div class="about-person">
+        <img src="assets/roman-groiss-portrait.jpg" width="1600" height="1573" loading="lazy" alt="" data-i18n-attr="alt:about.portraitAlt" />
+        <p data-i18n="about.intro"></p>
+      </div>
+    </section>
+  </main>
 
-      <section class="about-section" id="about" aria-labelledby="about-title">
-        <div class="about-section__copy" data-reveal><p class="eyebrow" data-i18n="about.eyebrow"></p><h2 id="about-title" data-i18n="about.title"></h2><p class="about-section__intro" data-i18n="about.intro"></p><a class="button button--ink" href="mailto:contact@coldwetgames.com"><span data-i18n="about.contactAction"></span><svg class="arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12H20M12 4L20 12L12 20" /></svg></a></div>
-        <figure class="portrait" data-reveal><img src="assets/roman-groiss-portrait.jpg" alt="" width="1600" height="1573" loading="lazy" decoding="async" data-i18n-attr="alt:about.portraitAlt" /></figure>
-        <div class="studio-note"><img src="assets/cold-and-wet-mountain-clean.png" alt="" width="763" height="596" /><p><strong data-i18n="hero.statusLabel"></strong><span data-i18n="hero.status"></span></p></div>
-      </section>
-    </main>
-
-    <footer class="site-footer" id="contact">
-      <div class="contact-heading"><p class="eyebrow" data-i18n="navigation.contact"></p><a class="contact-heading__link" href="mailto:contact@coldwetgames.com"><span data-i18n="about.contactAction"></span><svg class="arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12H20M12 4L20 12L12 20" /></svg></a></div>
-      <a class="contact-email" href="mailto:contact@coldwetgames.com" data-i18n="footer.email"></a>
-      <div class="footer-bottom"><span data-i18n="footer.copyright"></span><a href="#top"><span data-i18n="footer.backToTop"></span><svg class="arrow arrow--up" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12H20M12 4L20 12L12 20" /></svg></a></div>
-    </footer>
-  </div>
+  <footer class="contact wrap" id="contact">
+    <h2 data-i18n="navigation.contact"></h2>
+    <a class="email" href="mailto:contact@coldwetgames.com" data-i18n="footer.email"></a>
+    <button class="motion-toggle" type="button" aria-pressed="false" data-i18n-attr="aria-label:motion.label,title:motion.hint" hidden>
+      <i aria-hidden="true"></i><span data-i18n="motion.label"></span>
+    </button>
+  </footer>
 </body>
 </html>

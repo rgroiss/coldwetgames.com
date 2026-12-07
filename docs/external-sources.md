@@ -1,13 +1,20 @@
 # External source log
 
+## Cat Mafia portfolio feature
+
+- Both WebP stills come from the studio recording `Cat Mafia 2026-12-04 20-46-09.mp4`. Nacho appears at 00:40.50 and the pizzeria raid at 00:50.20. The crops omit the surrounding game interface.
+- `assets/projects/cat-mafia-raid.mp4` is a silent 960 × 540 H.264 excerpt from 00:48.40–00:51.67 in the same recording. The Screening Room plays it on request.
+- The paw tile uses the artist-supplied `assets/ui/paw_pattern/Pawpattern.png`. Its stagger and drift follow the game's `shaders/ui/paw_pattern.gdshader`. The website's nine-slice border follows the irregular painted rim of `scripts/ui/sketched_panel.gd`.
+- Balsamiq Sans Bold comes from the game's `assets/fonts/balsamiqsans` folder. Its SIL Open Font License is included at `assets/fonts/BalsamiqSans-OFL.txt`.
+
 ## Original studio material
 
 | Resource | Source / owner | Local use |
 | --- | --- | --- |
-| Mountain mark | User-provided, Cold and Wet Studios / Roman Groiss | Original transparent PNG in header and studio note |
+| Mountain mark | User-provided, Cold and Wet Studios / Roman Groiss | Original transparent PNG, used in earlier site designs |
 | Roman Groiss portrait | User-provided, Roman Groiss | Existing JPEG; CSS monochrome treatment and responsive crop |
-| YSIITU official header | [Studio Steam listing](https://store.steampowered.com/app/5017960/Your_Suffering_Is_Important_to_Us/) | Official 460 × 215 header, refreshed 2026-09-21; content-versioned HTML image and 3D texture |
-| Heavy Wake environment | User-provided, Cold and Wet Studios | Existing forest artwork used as a large project background |
+| YSIITU official header | [Studio Steam listing](https://store.steampowered.com/app/5017960/Your_Suffering_Is_Important_to_Us/) | Official 460 × 215 header used in the poster shelf and project detail |
+| Heavy Wake environment | User-provided, Cold and Wet Studios | Existing forest artwork used on the game shelf |
 | Heavy Wake official header | [Studio Steam listing](https://store.steampowered.com/app/4235660/Heavy_Wake/) | Existing 460 × 215 capsule, unchanged |
 | UBER//DOSE artwork | User-provided student-project material | Existing JPEG, unchanged; exact artwork credit remains unrecorded |
 | Project facts and copy | Existing localisation dictionary and owner corrections | Preserved without factual additions |
@@ -25,7 +32,7 @@ Acquired for the local redesign on 2026-09-21. Three.js 0.180.0 was selected for
 
 Official font source repositories: [Barlow Condensed](https://github.com/google/fonts/tree/main/ofl/barlowcondensed), [Space Grotesk](https://github.com/google/fonts/tree/main/ofl/spacegrotesk). Binary files came from fonts.gstatic.com through the Google Fonts CSS API.
 
-All runtime assets are served locally. No external template, component demo, stock photograph, invented game screenshot or generated game art is incorporated. The gallery layout and 3D exhibit are original code.
+All runtime assets are served locally. No external template, component demo, stock photograph, invented game screenshot or generated game art is incorporated. The Screening Room layout and interactions are original code.
 
 The older design-research documents remain historical research, not the current implementation specification.
 
