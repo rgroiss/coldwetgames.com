@@ -62,9 +62,6 @@
     rotationToggle.setAttribute('aria-pressed', String(rotationRequested && motionEnabled()));
     if (!rotationRequested || !motionEnabled() || !shelfVisible || hoveringGames || document.hidden) return;
     rotationTimer = setTimeout(() => {
-      // Keep the frame steady while rotating between differently sized game cards.
-      const currentPanel = document.getElementById(selected);
-      if (currentPanel) library.style.setProperty('--detail-floor', currentPanel.offsetHeight + 'px');
       showProject(gameIds[(gameIds.indexOf(selected) + 1) % gameIds.length]);
       scheduleRotation();
     }, rotationInterval);
@@ -105,11 +102,9 @@
     }, { threshold: .5 }).observe(shelf);
   }
   document.addEventListener('visibilitychange', scheduleRotation);
-  window.addEventListener('resize', () => library.style.removeProperty('--detail-floor'));
 
   function chooseProject(id) {
     stopRotation();
-    library.style.removeProperty('--detail-floor');
     showProject(id);
   }
 

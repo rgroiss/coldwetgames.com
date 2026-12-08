@@ -10,7 +10,7 @@ Show Nacho’s portrait from the lair, the game title, the separate working-titl
 
 ## Game shelf
 
-Five artwork buttons open details below the shelf in newest-first order. The shelf uses five columns on wide screens, three on tablets and two on phones. Only the selected entry expands. Its URL can be shared directly. Escape collapses the panel and returns focus to its poster.
+Five artwork buttons open details below the shelf in newest-first order. The shelf uses five columns on wide screens, three on tablets and two on phones. Expanded entries share a grid row sized to fit the tallest project at the current width. Only the selected entry is visible and interactive. Its URL can be shared directly. Escape collapses the row and returns focus to its poster.
 
 Cat Mafia opens by default. Every 12 seconds the shelf advances while at least half the posters are in view. Hovering over the posters or the open card pauses the timer. Choosing a game, opening a project link, or focusing a poster leaves the choice with the visitor. The control next to Games pauses or restarts rotation. Both the site motion preference and the operating system's reduced-motion preference apply.
 
@@ -18,7 +18,7 @@ The Cat Mafia entry uses the game's animated paw tile. The title and working-tit
 
 Heavy Wake uses its forest landscape behind the capsule, with shading under the copy. UBER//DOSE uses teal print grain and mint scanlines.
 
-The eye-tracking game's capsule centers IGRASANIHTDMPFAAI on a vignetted crop of the lecture hall. The expanded entry pairs the full gameplay screenshot with a dark green chalkboard texture made from the site's print grain and soft eraser marks.
+The eye-tracking game's capsule centers IGRASANIHTDMPFAAI on a vignetted crop of the lecture hall. Its expanded entry pairs the full screenshot with cyan and coral waveforms from the in-game lecture. The graph grid fades behind the copy.
 
 ## Motion and accessibility
 

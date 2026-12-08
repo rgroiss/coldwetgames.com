@@ -116,9 +116,9 @@
           capsuleTitle: "IGRASANIHTDMPFAAI",
           caption: "I Got Reincarnated as Superman…",
           description:
-            "You’ve been reincarnated as Superman, and you still have to pay attention in class. In this eye-tracking game, watching the slides earns points. Glance away to zap aliens before they reach your professor. Linger on a classmate’s video and your score drops. Then the slides start flying.",
+            "Watch the lecture slides to earn points. Look away to zap aliens with your laser eyes before they reach your professor. Then the slides start flying.",
           technology: "Unity",
-          controls: "Tobii eye tracking or mouse",
+          controls: "Tobii eye tracking",
           artAlt: "Two green aliens flank the professor beneath a projected maths slide. The attention counter reads 68, and distracting videos play among the lecture hall seats.",
         },
         uberDose: {
