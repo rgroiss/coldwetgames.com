@@ -127,14 +127,6 @@
 }
 .wake-card-row img { height: clamp(10rem, 24vw, 17.5rem); object-fit: contain; }
 .render-viewer[data-matte="cards"] .viewer-image { image-rendering: pixelated; }
-.render-viewer:is([data-matte="folio"], [data-matte="cards"]) .viewer-description {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
-  clip-path: inset(50%);
-}
-.render-viewer:is([data-matte="folio"], [data-matte="cards"]) .viewer-footer { justify-content: flex-end; }
 
 @media (max-width: 50rem) {
   .wake-sheets { grid-template-columns: repeat(2, minmax(0, 1fr)); }

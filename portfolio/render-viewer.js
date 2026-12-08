@@ -5,7 +5,6 @@
   const galleries = document.querySelectorAll('[data-image-gallery]');
   const image = viewer.querySelector('.viewer-image');
   const title = viewer.querySelector('#viewer-title');
-  const description = viewer.querySelector('.viewer-description');
   let current = 0;
   let links = [];
 
@@ -13,8 +12,7 @@
     current = (index + links.length) % links.length;
     const link = links[current];
     const labelId = link.closest('[aria-labelledby]').getAttribute('aria-labelledby');
-    title.textContent = document.getElementById(labelId).textContent;
-    description.textContent = link.querySelector('img').alt;
+    title.textContent = link.getAttribute('aria-label') || document.getElementById(labelId).textContent;
     image.src = link.href;
   }
 

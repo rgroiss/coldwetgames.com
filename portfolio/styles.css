@@ -226,8 +226,7 @@ html:has(.render-viewer[open]) { overflow: hidden; }
   object-fit: contain;
   background: #100f10;
 }
-.viewer-footer { margin-top: .5rem; }
-.viewer-description { flex: 1; padding-right: .25rem; font-size: .92rem; color: var(--muted); }
+.viewer-footer { margin-top: .5rem; justify-content: flex-end; }
 .viewer-control {
   display: grid;
   place-items: center;
@@ -274,7 +273,6 @@ html:has(.render-viewer[open]) { overflow: hidden; }
   .courtyard-copy { padding: .35rem .2rem .5rem; }
   .prop-grid { grid-template-columns: minmax(0, 1fr); }
   .prop { grid-column: auto; }
-  .viewer-description { font-size: .8rem; }
 }
 @media (max-height: 33rem) {
   .viewer-image { height: 56dvh; }
