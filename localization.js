@@ -12,7 +12,7 @@
         siteName: "ColdWetGames",
         siteLabel: "ColdWetGames homepage",
         heading: "Digital Arts Portfolio",
-        intro: "Application preview for FH Upper Austria in Hagenberg",
+        intro: "Application for FH Upper Austria in Hagenberg",
         art3d: "3D Art",
         art2d: "2D Art",
         art3dContext: "Blender · First semester, MTD",
@@ -169,7 +169,6 @@
           gambleAlt: "Two dice tumble inside a frame that shifts from orange to blue.",
           soulfireAlt: "A raised green hand glows inside the white combat frame.",
         },
-        selectionStatus: "Work samples are being selected.",
         games: {
           heavyWake: {
             context: "MTD team project",

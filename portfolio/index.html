@@ -8,10 +8,10 @@
   <title data-i18n="application.title">Roman Groiss – Digital Arts Portfolio</title>
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../styles.css?v=screening-room-8">
-  <link rel="stylesheet" href="styles.css?v=8">
+  <link rel="stylesheet" href="styles.css?v=10">
   <link rel="stylesheet" href="heavy-wake.css?v=5">
   <link rel="stylesheet" href="drawings.css?v=3">
-  <script src="../localization.js?v=application-portfolio-14" defer></script>
+  <script src="../localization.js?v=application-portfolio-16" defer></script>
   <script src="render-viewer.js?v=4" defer></script>
   <script src="heavy-wake.js?v=1" defer></script>
 </head>
@@ -30,10 +30,20 @@
 
   <main class="wrap" id="work">
     <header class="intro">
-      <p class="name" data-i18n="brand.headerName"></p>
-      <h1 data-i18n="application.heading"></h1>
-      <p class="program" data-i18n="application.intro"></p>
-      <p class="selection-status" data-i18n="application.selectionStatus"></p>
+      <div class="intro-copy">
+        <p class="name" data-i18n="brand.headerName"></p>
+        <h1 data-i18n="application.heading"></h1>
+        <p class="program" data-i18n="application.intro"></p>
+      </div>
+      <a class="intro-work" href="#drawing-dark-title">
+        <img src="drawings/teal-768.webp" srcset="drawings/teal-768.webp 768w, drawings/teal.webp 2160w"
+             sizes="(max-width: 62rem) 38vw, 24rem" width="2160" height="2160" fetchpriority="high"
+             alt="" data-i18n-attr="alt:application.drawings.tealAlt">
+        <span class="intro-caption">
+          <span data-i18n="application.workNames.teal"></span>
+          <span data-i18n="application.drawings.figures"></span>
+        </span>
+      </a>
     </header>
 
     <section class="games" id="games" aria-labelledby="games-title">
