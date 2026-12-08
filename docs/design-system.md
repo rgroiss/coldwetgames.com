@@ -18,7 +18,7 @@ The Cat Mafia entry uses the game's animated paw tile. The title and working-tit
 
 Heavy Wake uses its forest landscape behind the capsule, with shading under the copy. UBER//DOSE uses teal print grain and mint scanlines.
 
-The eye-tracking game's capsule centers IGRASANIHTDMPFAAI on a vignetted crop of the lecture hall. Its expanded entry pairs the full screenshot with cyan and coral waveforms from the in-game lecture. The graph grid fades behind the copy.
+The eye-tracking game's capsule centers IGRASANIHTDMPFAAI on a vignetted crop of the lecture hall. Its expanded entry pairs the full screenshot with a dark graph grid that fades behind the copy.
 
 ## Motion and accessibility
 

@@ -183,10 +183,10 @@ html[data-motion="on"] .detail-cat:not([hidden])::before { animation: paw-drift 
 }
 .detail-wake .detail-image { max-width: 20rem; justify-self: center; }
 .detail-lecture {
-  --wave-shade: linear-gradient(105deg, transparent, #0b14254d 37%, #0b1425d9 61%, #0b142591);
+  --grid-shade: linear-gradient(105deg, transparent, #0b14254d 37%, #0b1425d9 61%, #0b142591);
   background:
-    var(--wave-shade),
-    #101c30 url("assets/textures/lecture-waveforms.webp") 22% 43% / 34rem auto repeat;
+    var(--grid-shade),
+    #101c30 url("assets/textures/lecture-grid.webp") 22% 43% / 34rem auto repeat;
 }
 .detail-lecture .detail-image { border-radius: .25rem; box-shadow: 0 .3rem 1rem #050b18a8; }
 .detail-lecture h3 { font-family: var(--display); font-weight: 800; letter-spacing: -.015em; text-wrap: balance; }
@@ -223,7 +223,7 @@ html[data-motion="on"] .motion-toggle i::after { transition: transform 110ms var
   .feature-still { object-position: 100% 52%; }
   .detail { grid-template-columns: 1fr; }
   .detail-wake { --forest-shade: linear-gradient(180deg, transparent, #1a1027cf 54%, #1a1027ef); }
-  .detail-lecture { --wave-shade: linear-gradient(175deg, transparent, #0b142550 38%, #0b1425d9 70%); }
+  .detail-lecture { --grid-shade: linear-gradient(175deg, transparent, #0b142550 38%, #0b1425d9 70%); }
   .detail-image { max-width: 32rem; justify-self: center; }
   .detail-cat { padding: clamp(1.25rem, 6vw, 2.75rem); }
   .cat-copy { grid-row: 1; }

@@ -2,7 +2,7 @@
 
 ## Eye-tracking game
 
-Roman supplied the 1920 × 1080 screenshot of the professor between two aliens. The website stores a lossless WebP copy in `assets/projects/lecture-hall.webp`. CSS crops and shades it on the shelf. The expanded entry displays the full frame. Its `lecture-waveforms.webp` texture traces one period of the two curves shown on the opening slide of the game's lecture video, recoloured cyan and coral on a dark graph grid.
+Roman supplied the 1920 × 1080 screenshot of the professor between two aliens. The website stores a lossless WebP copy in `assets/projects/lecture-hall.webp`. CSS crops and shades it on the shelf. The expanded entry displays the full frame over a locally created graph grid.
 
 ## Cat Mafia portfolio feature
 
