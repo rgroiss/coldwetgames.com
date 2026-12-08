@@ -8,8 +8,9 @@
   <title data-i18n="application.title">Roman Groiss – Digital Arts Portfolio</title>
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../styles.css?v=screening-room-8">
-  <link rel="stylesheet" href="styles.css?v=3">
-  <script src="../localization.js?v=application-portfolio-2" defer></script>
+  <link rel="stylesheet" href="styles.css?v=4">
+  <script src="../localization.js?v=application-portfolio-3" defer></script>
+  <script src="render-viewer.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#work" data-i18n="accessibility.skipToWork"></a>
@@ -119,16 +120,110 @@
       </div>
     </section>
 
-    <div class="art-sections">
-      <section id="3d-art" aria-labelledby="3d-title">
+    <section class="render-gallery" id="3d-art" aria-labelledby="3d-title">
+      <header class="art-heading">
         <h2 id="3d-title" data-i18n="application.art3d"></h2>
-        <p data-i18n="application.art3dIntro"></p>
+        <p data-i18n="application.art3dContext"></p>
+      </header>
+
+      <article class="courtyard" aria-labelledby="courtyard-title">
+        <header class="courtyard-copy">
+          <h3 id="courtyard-title" data-i18n="application.renders.cozyPlace"></h3>
+          <p data-i18n="application.renders.cozyCredit"></p>
+        </header>
+        <div class="courtyard-day">
+          <a class="render-link" href="renders/cozy-place-day.webp">
+            <img src="renders/cozy-place-day.webp" srcset="renders/cozy-place-day-768.webp 768w, renders/cozy-place-day.webp 1920w" sizes="(max-width: 48rem) 90vw, (max-width: 80rem) 57vw, 46rem" width="1920" height="1080" alt="" loading="lazy" decoding="async" data-i18n-attr="alt:application.renders.dayAlt">
+            <span class="lighting-label" data-i18n="application.renders.daylight"></span>
+          </a>
+        </div>
+        <div class="courtyard-night">
+          <a class="render-link" href="renders/cozy-place-night.webp">
+            <img src="renders/cozy-place-night.webp" srcset="renders/cozy-place-night-768.webp 768w, renders/cozy-place-night.webp 1920w" sizes="(max-width: 48rem) 90vw, (max-width: 80rem) 30vw, 23rem" width="1920" height="1080" alt="" loading="lazy" decoding="async" data-i18n-attr="alt:application.renders.nightAlt">
+            <span class="lighting-label" data-i18n="application.renders.night"></span>
+          </a>
+        </div>
+      </article>
+
+      <section class="prop-wall" aria-labelledby="prop-wall-title">
+        <h3 id="prop-wall-title" data-i18n="application.renders.props"></h3>
+        <div class="prop-grid">
+          <figure class="prop prop-column" aria-labelledby="model-column">
+            <div class="column-pair">
+              <a class="render-link" href="renders/ionic-column.webp">
+                <img src="renders/ionic-column.webp" srcset="renders/ionic-column-768.webp 768w, renders/ionic-column.webp 1920w" sizes="(max-width: 48rem) 45vw, (max-width: 80rem) 30vw, 24rem" width="1920" height="1080" alt="" loading="lazy" decoding="async" data-i18n-attr="alt:application.renders.columnAlt">
+              </a>
+              <a class="render-link" href="renders/ionic-capital.webp">
+                <img src="renders/ionic-capital.webp" srcset="renders/ionic-capital-768.webp 768w, renders/ionic-capital.webp 1920w" sizes="(max-width: 48rem) 45vw, (max-width: 80rem) 30vw, 24rem" width="1920" height="1080" alt="" loading="lazy" decoding="async" data-i18n-attr="alt:application.renders.capitalAlt">
+              </a>
+            </div>
+            <figcaption id="model-column" data-i18n="application.renders.column"></figcaption>
+          </figure>
+          <figure class="prop prop-fountain" aria-labelledby="model-fountain">
+            <a class="render-link" href="renders/fountain.webp">
+              <img src="renders/fountain.webp" srcset="renders/fountain-768.webp 768w, renders/fountain.webp 1920w" sizes="(max-width: 38rem) 90vw, (max-width: 48rem) 45vw, (max-width: 80rem) 30vw, 24rem" width="1920" height="1080" alt="" loading="lazy" decoding="async" data-i18n-attr="alt:application.renders.fountainAlt">
+            </a>
+            <figcaption id="model-fountain" data-i18n="application.renders.fountain"></figcaption>
+          </figure>
+          <figure class="prop prop-couch" aria-labelledby="model-couch">
+            <a class="render-link" href="renders/couch.webp">
+              <img src="renders/couch.webp" srcset="renders/couch-768.webp 768w, renders/couch.webp 1920w" sizes="(max-width: 38rem) 90vw, (max-width: 80rem) 45vw, 36rem" width="1920" height="1080" alt="" loading="lazy" decoding="async" data-i18n-attr="alt:application.renders.couchAlt">
+            </a>
+            <figcaption id="model-couch" data-i18n="application.renders.couch"></figcaption>
+          </figure>
+          <figure class="prop prop-brazier" aria-labelledby="model-brazier">
+            <a class="render-link" href="renders/brazier.webp">
+              <img src="renders/brazier.webp" srcset="renders/brazier-768.webp 768w, renders/brazier.webp 1920w" sizes="(max-width: 38rem) 90vw, (max-width: 80rem) 45vw, 36rem" width="1920" height="1080" alt="" loading="lazy" decoding="async" data-i18n-attr="alt:application.renders.brazierAlt">
+            </a>
+            <figcaption id="model-brazier" data-i18n="application.renders.brazier"></figcaption>
+          </figure>
+        </div>
       </section>
-      <section id="2d-art" aria-labelledby="2d-title">
-        <h2 id="2d-title" data-i18n="application.art2d"></h2>
-        <p data-i18n="application.art2dIntro"></p>
-      </section>
-    </div>
+
+      <div class="model-studies">
+        <article class="model-study" aria-labelledby="model-toy-robot">
+          <h3 id="model-toy-robot" data-i18n="application.renders.robot"></h3>
+          <div class="study-pair toy-robot-pair">
+            <a class="render-link" href="renders/toy-robot.webp">
+              <img src="renders/toy-robot.webp" width="501" height="789" alt="" loading="lazy" decoding="async" data-i18n-attr="alt:application.renders.robotAlt">
+            </a>
+            <a class="render-link" href="renders/toy-robot-detail.webp">
+              <img src="renders/toy-robot-detail.webp" width="1059" height="788" alt="" loading="lazy" decoding="async" data-i18n-attr="alt:application.renders.robotDetailAlt">
+            </a>
+          </div>
+        </article>
+
+        <article class="model-study" aria-labelledby="model-glass-table">
+          <h3 id="model-glass-table" data-i18n="application.renders.table"></h3>
+          <div class="study-pair glass-table-pair">
+            <a class="render-link" href="renders/glass-table.webp">
+              <img src="renders/glass-table.webp" width="762" height="576" alt="" loading="lazy" decoding="async" data-i18n-attr="alt:application.renders.tableAlt">
+            </a>
+            <a class="render-link" href="renders/glass-table-detail.webp">
+              <img src="renders/glass-table-detail.webp" width="820" height="697" alt="" loading="lazy" decoding="async" data-i18n-attr="alt:application.renders.tableDetailAlt">
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="drawing-section" id="2d-art" aria-labelledby="2d-title">
+      <h2 id="2d-title" data-i18n="application.art2d"></h2>
+      <p data-i18n="application.art2dIntro"></p>
+    </section>
+
+    <dialog class="render-viewer" aria-labelledby="viewer-title">
+      <div class="viewer-toolbar">
+        <h3 id="viewer-title"></h3>
+        <button type="button" class="viewer-control viewer-close" autofocus data-i18n-attr="aria-label:application.renders.close"></button>
+      </div>
+      <img class="viewer-image" alt="">
+      <div class="viewer-footer">
+        <p class="viewer-description" aria-live="polite" aria-atomic="true"></p>
+        <button type="button" class="viewer-control viewer-prev" data-i18n-attr="aria-label:application.renders.previous"></button>
+        <button type="button" class="viewer-control viewer-next" data-i18n-attr="aria-label:application.renders.next"></button>
+      </div>
+    </dialog>
   </main>
 </body>
 </html>
