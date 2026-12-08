@@ -18,7 +18,7 @@
         art3dContext: "Blender · First semester, MTD",
         renders: {
           cozyPlace: "Cozy Place",
-          cozyCredit: "I built the courtyard around my fountain, columns, couch and brazier, then lit it for day and night.",
+          cozyCredit: "I built the courtyard around my fountain, columns, couch and brazier.",
           daylight: "Daylight",
           night: "Night",
           props: "Courtyard props",
