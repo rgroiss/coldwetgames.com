@@ -16,6 +16,16 @@
         art3d: "3D Art",
         art2d: "2D Art",
         art3dContext: "Blender · First semester, MTD",
+        vvvv: {
+          title: "vvvv",
+          context: "Creative coding · MTD coursework",
+          tidal: "Tidal Ring",
+          tidalMedium: "Sound-reactive scene",
+          tidalLabel: "Tidal Ring, a ring of spheres rising and falling to music",
+          grid: "Grid Pattern",
+          gridMedium: "Mouse interaction",
+          gridLabel: "Grid Pattern, a field of stars changing colour and shape around the pointer",
+        },
         renders: {
           cozyPlace: "Cozy Place",
           cozyCredit: "I built the courtyard around my fountain, columns, couch and brazier.",

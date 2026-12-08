@@ -8,10 +8,10 @@
   <title data-i18n="application.title">Roman Groiss – Digital Arts Portfolio</title>
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../styles.css?v=screening-room-8">
-  <link rel="stylesheet" href="styles.css?v=6">
+  <link rel="stylesheet" href="styles.css?v=7">
   <link rel="stylesheet" href="heavy-wake.css?v=5">
   <link rel="stylesheet" href="drawings.css?v=3">
-  <script src="../localization.js?v=application-portfolio-11" defer></script>
+  <script src="../localization.js?v=application-portfolio-12" defer></script>
   <script src="render-viewer.js?v=3" defer></script>
   <script src="heavy-wake.js?v=1" defer></script>
 </head>
@@ -23,6 +23,7 @@
       <a href="#games" data-i18n="navigation.work"></a>
       <a href="#3d-art" data-i18n="application.art3d"></a>
       <a href="#2d-art" data-i18n="application.art2d"></a>
+      <a href="#vvvv" data-i18n="application.vvvv.title"></a>
     </nav>
   </header>
 
@@ -511,6 +512,33 @@
             </a>
           </section>
         </div>
+      </div>
+    </section>
+
+    <section class="vvvv-gallery" id="vvvv" aria-labelledby="vvvv-title">
+      <header class="art-heading">
+        <h2 id="vvvv-title" data-i18n="application.vvvv.title"></h2>
+        <p data-i18n="application.vvvv.context"></p>
+      </header>
+      <div class="vvvv-studies">
+        <figure>
+          <video controls playsinline preload="metadata" width="960" height="540"
+                 src="vvvv/tidal-ring.mp4" poster="vvvv/tidal-ring.webp"
+                 data-i18n-attr="aria-label:application.vvvv.tidalLabel"></video>
+          <figcaption>
+            <h3 data-i18n="application.vvvv.tidal"></h3>
+            <p data-i18n="application.vvvv.tidalMedium"></p>
+          </figcaption>
+        </figure>
+        <figure>
+          <video controls playsinline loop preload="metadata" width="960" height="540"
+                 src="vvvv/grid-pattern.mp4" poster="vvvv/grid-pattern.webp"
+                 data-i18n-attr="aria-label:application.vvvv.gridLabel"></video>
+          <figcaption>
+            <h3 data-i18n="application.vvvv.grid"></h3>
+            <p data-i18n="application.vvvv.gridMedium"></p>
+          </figcaption>
+        </figure>
       </div>
     </section>
 
