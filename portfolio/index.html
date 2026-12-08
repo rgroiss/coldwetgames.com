@@ -8,11 +8,11 @@
   <title data-i18n="application.title">Roman Groiss – Digital Arts Portfolio</title>
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../styles.css?v=screening-room-8">
-  <link rel="stylesheet" href="styles.css?v=7">
+  <link rel="stylesheet" href="styles.css?v=8">
   <link rel="stylesheet" href="heavy-wake.css?v=5">
   <link rel="stylesheet" href="drawings.css?v=3">
-  <script src="../localization.js?v=application-portfolio-13" defer></script>
-  <script src="render-viewer.js?v=3" defer></script>
+  <script src="../localization.js?v=application-portfolio-14" defer></script>
+  <script src="render-viewer.js?v=4" defer></script>
   <script src="heavy-wake.js?v=1" defer></script>
 </head>
 <body>
@@ -24,6 +24,7 @@
       <a href="#3d-art" data-i18n="application.art3d"></a>
       <a href="#2d-art" data-i18n="application.art2d"></a>
       <a href="#vvvv" data-i18n="application.vvvv.title"></a>
+      <a href="#photography" data-i18n="application.photography.nav"></a>
     </nav>
   </header>
 
@@ -539,6 +540,16 @@
           </figcaption>
         </figure>
       </div>
+    </section>
+
+    <section class="photography" id="photography" aria-labelledby="photo-title" data-image-gallery>
+      <a class="render-link" href="photography/frozen-spring-2400.webp" aria-labelledby="photo-title">
+        <img src="photography/frozen-spring-960.webp"
+             srcset="photography/frozen-spring-960.webp 960w, photography/frozen-spring-2400.webp 2400w"
+             sizes="(max-width: 60rem) 90vw, 54rem" width="2400" height="1600"
+             loading="lazy" decoding="async" alt="" data-i18n-attr="alt:application.photography.alt">
+      </a>
+      <h2 id="photo-title" data-i18n="application.photography.title"></h2>
     </section>
 
     <dialog class="render-viewer" aria-labelledby="viewer-title">

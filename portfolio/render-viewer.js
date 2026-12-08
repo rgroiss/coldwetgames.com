@@ -13,6 +13,7 @@
     const link = links[current];
     const labelId = link.closest('[aria-labelledby]').getAttribute('aria-labelledby');
     title.textContent = link.getAttribute('aria-label') || document.getElementById(labelId).textContent;
+    image.alt = link.querySelector('img')?.alt || '';
     image.src = link.href;
   }
 
@@ -24,6 +25,7 @@
         if (event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
         event.preventDefault();
         links = items;
+        viewer.querySelector('.viewer-footer').hidden = links.length === 1;
         viewer.dataset.matte = gallery.dataset.imageGallery;
         show(index);
         viewer.showModal();
@@ -35,7 +37,7 @@
   viewer.querySelector('.viewer-next').addEventListener('click', () => show(current + 1));
   viewer.querySelector('.viewer-close').addEventListener('click', () => viewer.close());
   viewer.addEventListener('keydown', event => {
-    if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+    if (links.length < 2 || (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight')) return;
     event.preventDefault();
     show(current + (event.key === 'ArrowLeft' ? -1 : 1));
   });

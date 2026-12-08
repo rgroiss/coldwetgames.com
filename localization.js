@@ -16,6 +16,11 @@
         art3d: "3D Art",
         art2d: "2D Art",
         art3dContext: "Blender · First semester, MTD",
+        photography: {
+          nav: "Photography",
+          title: "I also took one good photo.",
+          alt: "Sunlight catches water droplets suspended above a fountain against a blurred green background.",
+        },
         vvvv: {
           title: "vvvv",
           heading: "vvvv (course in progress)",

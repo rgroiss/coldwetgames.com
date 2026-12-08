@@ -228,6 +228,17 @@ h2 { font-size: clamp(2rem, 6vw, 3.5rem); }
 .toy-robot-pair { grid-template-columns: 0.635fr 1.344fr; }
 .glass-table-pair { grid-template-columns: 1.323fr 1.176fr; }
 
+.photography {
+  max-width: 54rem;
+  margin-inline: auto;
+  padding-block: clamp(1rem, 3vw, 2rem) clamp(3rem, 8vw, 7rem);
+}
+.photography h2 {
+  margin-top: .75rem;
+  font-size: clamp(1.5rem, 3vw, 2.25rem);
+  text-transform: none;
+}
+
 .render-viewer {
   box-sizing: border-box;
   width: min(94vw, 96rem);
@@ -255,6 +266,7 @@ html:has(.render-viewer[open]) { overflow: hidden; }
   background: #100f10;
 }
 .viewer-footer { margin-top: .5rem; justify-content: flex-end; }
+.viewer-footer[hidden] { display: none; }
 .viewer-control {
   display: grid;
   place-items: center;
