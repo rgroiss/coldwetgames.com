@@ -53,7 +53,6 @@
           studio: "Studio drawings",
           creatures: "Creature sketches",
           poison: "Poison Man",
-          experiment: "Digital drawing experiment",
           tealAlt: "A seated figure drawn in turquoise lines on black, one leg folded to the side.",
           yellowBackAlt: "Yellow lines trace a bent figure seen from behind.",
           blueStandingAlt: "A standing figure in profile, outlined in blue on black.",
