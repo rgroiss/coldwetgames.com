@@ -15,10 +15,34 @@
         intro: "Application preview for FH Upper Austria in Hagenberg",
         art3d: "3D Art",
         art2d: "2D Art",
-        gamesIntro: "Case studies with my contributions, production work and gameplay excerpts.",
         art3dIntro: "Modeling, props and environments.",
         art2dIntro: "Character design, anatomy studies and digital drawing.",
         selectionStatus: "Work samples are being selected.",
+        games: {
+          heavyWake: {
+            context: "MTD team project",
+            description:
+              "A dark-fantasy deckbuilding RPG. Recruit companions and fight tactical card battles as Fyodor searches a cursed island for a cure for his people.",
+            contribution:
+              "I directed the project, worked on game design and combat development, and created character and monster art, including Fyodor’s design.",
+          },
+          yourSuffering: {
+            contribution: "I made the game solo, writing all the code and creating all the art.",
+          },
+          uberDose: {
+            context: "MTD Game Production team project",
+            description:
+              "A first-person shooter set in a research facility. Fight waves of mutated enemies and choose an upgrade between rounds to survive the next wave.",
+            contribution: "I helped design the game and served as the team’s main developer.",
+          },
+          lecture: {
+            context: "Unity team project",
+            contribution: "I worked on the game design and was the main developer for our eye-tracking project.",
+          },
+          catMafia: {
+            contribution: "I direct the project and work on its game design and development.",
+          },
+        },
       },
       accessibility: {
         skipToWork: "Skip to selected work",

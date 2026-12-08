@@ -1,29 +1,5 @@
-@font-face {
-  font-family: "Barlow Condensed";
-  src: url("../assets/fonts/barlow-condensed-800-latin.woff2") format("woff2");
-  font-weight: 800;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Space Grotesk";
-  src: url("../assets/fonts/space-grotesk-latin.woff2") format("woff2");
-  font-weight: 400 700;
-  font-display: swap;
-}
-
 :root {
-  color-scheme: dark;
-  --canvas: #171518;
-  --ink: #fff7eb;
-  --muted: #c4bdbe;
-  --accent: #ecc5b5;
-  --line: #453e43;
-  --display: "Barlow Condensed", Impact, sans-serif;
-  background: var(--canvas);
-  color: var(--ink);
-  font-family: "Space Grotesk", Arial, sans-serif;
-  line-height: 1.5;
+  --accent: var(--peach);
   scroll-padding-top: 1rem;
 }
 
@@ -71,7 +47,7 @@ a { color: inherit; text-underline-offset: .2em; }
 .brand { font-weight: 700; }
 
 .intro {
-  padding-block: clamp(2.75rem, 9vw, 7rem) clamp(2.5rem, 6vw, 5rem);
+  padding-block: clamp(2.75rem, 6vw, 4.75rem) clamp(2rem, 4vw, 3.75rem);
   border-bottom: 1px solid var(--line);
 }
 
@@ -85,9 +61,9 @@ h1, h2 {
 }
 
 h1 {
-  max-width: 13ch;
+  max-width: 16ch;
   margin-block: .65rem 1rem;
-  font-size: clamp(3.2rem, 10vw, 8.5rem);
+  font-size: clamp(3.2rem, 8.5vw, 6.75rem);
   text-wrap: balance;
 }
 
@@ -95,27 +71,41 @@ h1 {
 .selection-status { margin-top: .75rem; color: var(--muted); }
 
 .games {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr);
-  gap: 1.5rem clamp(1.5rem, 6vw, 6rem);
   padding-block: clamp(2rem, 5vw, 4rem);
   border-bottom: 1px solid var(--line);
 }
 
 h2 { font-size: clamp(2rem, 6vw, 3.5rem); }
-.section-intro p, .art-sections p { margin-top: .65rem; color: var(--muted); }
-.section-intro p { max-width: 30ch; }
-.game-list { margin: 0; padding: 0; list-style: none; }
+.art-sections p { margin-top: .65rem; color: var(--muted); }
 
-.game-list li {
-  padding-block: .8rem;
-  border-bottom: 1px solid var(--line);
-  font-size: clamp(1rem, 2vw, 1.25rem);
-  font-weight: 600;
+.game-stack {
+  display: grid;
+  gap: clamp(1rem, 2.5vw, 1.75rem);
+  margin-top: clamp(1rem, 3vw, 2rem);
 }
 
-.game-list li:first-child { padding-top: 0; }
-.game-list li:last-child { padding-bottom: 0; border-bottom: 0; }
+.game-card {
+  grid-area: auto;
+  gap: clamp(1rem, 4vw, 3rem);
+  margin-top: 0;
+  padding: clamp(1.15rem, 3.5vw, 2.75rem);
+}
+
+.game-card .detail-image { border-radius: .35rem; }
+.game-card .game-copy { min-width: 0; }
+.game-card .store-link { margin-top: .25rem; }
+.game-card .working-title { color: var(--accent); }
+.game-card .cat-heading + p { margin-top: .7rem; }
+
+.game-contribution {
+  max-width: 54ch;
+  margin-top: .9rem;
+  padding-top: .75rem;
+  border-top: 1px solid #fff7eb38;
+}
+
+.game-contribution h4 { margin: 0 0 .25rem; font-size: .9rem; color: var(--accent); }
+.game-contribution p { font-size: .975rem; }
 
 .art-sections {
   display: grid;
@@ -125,5 +115,5 @@ h2 { font-size: clamp(2rem, 6vw, 3.5rem); }
 }
 
 @media (max-width: 39rem) {
-  .games, .art-sections { grid-template-columns: 1fr; }
+  .art-sections { grid-template-columns: 1fr; }
 }

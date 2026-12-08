@@ -7,8 +7,9 @@
   <meta name="description" data-i18n-attr="content:application.description">
   <title data-i18n="application.title">Roman Groiss – Digital Arts Portfolio</title>
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
-  <script src="../localization.js?v=application-portfolio-1" defer></script>
+  <link rel="stylesheet" href="../styles.css?v=screening-room-8">
+  <link rel="stylesheet" href="styles.css?v=2">
+  <script src="../localization.js?v=application-portfolio-2" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#work" data-i18n="accessibility.skipToWork"></a>
@@ -30,16 +31,92 @@
     </header>
 
     <section class="games" id="games" aria-labelledby="games-title">
-      <header class="section-intro">
-        <h2 id="games-title" data-i18n="navigation.work"></h2>
-        <p data-i18n="application.gamesIntro"></p>
-      </header>
-      <ul class="game-list">
-        <li data-i18n="projects.heavyWake.title"></li>
-        <li data-i18n="projects.yourSuffering.title"></li>
-        <li data-i18n="projects.uberDose.title"></li>
-        <li data-i18n="projects.lecture.title"></li>
-      </ul>
+      <h2 id="games-title" data-i18n="navigation.work"></h2>
+      <div class="game-stack">
+        <article class="detail detail-wake game-card" id="heavy-wake" aria-labelledby="heavy-wake-title">
+          <img class="detail-image" src="../assets/projects/heavy-wake-steam-header.jpg" width="460" height="215" alt="" decoding="async" data-i18n-attr="alt:projects.heavyWake.artAlt">
+          <div class="game-copy">
+            <h3 id="heavy-wake-title" data-i18n="projects.heavyWake.title"></h3>
+            <p data-i18n="application.games.heavyWake.description"></p>
+            <p class="facts">
+              <span data-i18n="application.games.heavyWake.context"></span>
+              <span data-i18n-attr="data-separator:projects.labels.separator" data-i18n="projects.heavyWake.state"></span>
+            </p>
+            <div class="game-contribution">
+              <h4 data-i18n="projects.labels.role"></h4>
+              <p data-i18n="application.games.heavyWake.contribution"></p>
+            </div>
+            <a class="store-link" href="https://store.steampowered.com/app/4235660/Heavy_Wake/" data-i18n="projects.heavyWake.action" data-i18n-attr="aria-label:projects.heavyWake.ariaLabel"></a>
+          </div>
+        </article>
+
+        <article class="detail detail-hell game-card" id="your-suffering" aria-labelledby="your-suffering-title">
+          <div class="lava-field" aria-hidden="true"></div>
+          <img class="detail-image" src="../assets/projects/ysiitu-steam-header-a04dc0e0.jpg" width="460" height="215" alt="" loading="lazy" decoding="async" data-i18n-attr="alt:projects.yourSuffering.steamArtAlt">
+          <div class="game-copy">
+            <h3 id="your-suffering-title" data-i18n="projects.yourSuffering.title"></h3>
+            <p data-i18n="projects.yourSuffering.description"></p>
+            <p class="facts">
+              <span data-i18n="projects.yourSuffering.technology"></span>
+              <span data-i18n-attr="data-separator:projects.labels.separator" data-i18n="projects.yourSuffering.steamState"></span>
+            </p>
+            <div class="game-contribution">
+              <h4 data-i18n="projects.labels.role"></h4>
+              <p data-i18n="application.games.yourSuffering.contribution"></p>
+            </div>
+            <a class="store-link" href="https://store.steampowered.com/app/5017960/Your_Suffering_Is_Important_to_Us/" data-i18n="projects.yourSuffering.steamAction" data-i18n-attr="aria-label:projects.yourSuffering.steamAriaLabel"></a>
+          </div>
+        </article>
+
+        <article class="detail detail-dose game-card" id="uberdose" aria-labelledby="uberdose-title">
+          <img class="detail-image" src="../assets/projects/uberdose.jpg" width="840" height="351" alt="" loading="lazy" decoding="async" data-i18n-attr="alt:projects.uberDose.artAlt">
+          <div class="game-copy">
+            <h3 id="uberdose-title" data-i18n="projects.uberDose.title"></h3>
+            <p data-i18n="application.games.uberDose.description"></p>
+            <p class="facts" data-i18n="application.games.uberDose.context"></p>
+            <div class="game-contribution">
+              <h4 data-i18n="projects.labels.role"></h4>
+              <p data-i18n="application.games.uberDose.contribution"></p>
+            </div>
+            <a class="store-link" href="https://camel-eon.itch.io/uberdose" data-i18n="projects.uberDose.action" data-i18n-attr="aria-label:projects.uberDose.ariaLabel"></a>
+          </div>
+        </article>
+
+        <article class="detail detail-lecture game-card" id="eye-tracking" aria-labelledby="eye-tracking-title">
+          <img class="detail-image" src="../assets/projects/lecture-hall.webp" width="1920" height="1080" alt="" loading="lazy" decoding="async" data-i18n-attr="alt:projects.lecture.artAlt">
+          <div class="game-copy">
+            <h3 id="eye-tracking-title" data-i18n="projects.lecture.title"></h3>
+            <p data-i18n="projects.lecture.description"></p>
+            <p class="facts">
+              <span data-i18n="application.games.lecture.context"></span>
+              <span data-i18n-attr="data-separator:projects.labels.separator" data-i18n="projects.lecture.controls"></span>
+            </p>
+            <div class="game-contribution">
+              <h4 data-i18n="projects.labels.role"></h4>
+              <p data-i18n="application.games.lecture.contribution"></p>
+            </div>
+          </div>
+        </article>
+
+        <article class="detail detail-cat cat-sketch game-card" id="cat-mafia" aria-labelledby="cat-mafia-title">
+          <img class="detail-image cat-sketch" src="../assets/projects/cat-mafia-pizzeria.webp" width="1078" height="675" alt="" loading="lazy" decoding="async" data-i18n-attr="alt:projects.catMafia.raidAlt">
+          <div class="game-copy">
+            <div class="cat-heading">
+              <h3 id="cat-mafia-title" data-i18n="projects.catMafia.title"></h3>
+              <p class="working-title" data-i18n="projects.catMafia.qualifier"></p>
+            </div>
+            <p data-i18n="projects.catMafia.description"></p>
+            <p class="facts">
+              <span data-i18n="projects.catMafia.technology"></span>
+              <span data-i18n-attr="data-separator:projects.labels.separator" data-i18n="projects.catMafia.state"></span>
+            </p>
+            <div class="game-contribution">
+              <h4 data-i18n="projects.labels.role"></h4>
+              <p data-i18n="application.games.catMafia.contribution"></p>
+            </div>
+          </div>
+        </article>
+      </div>
     </section>
 
     <div class="art-sections">
