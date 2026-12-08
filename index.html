@@ -15,8 +15,8 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="preload" href="assets/fonts/barlow-condensed-800-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="styles.css?v=screening-room-5" />
-  <script src="localization.js?v=screening-room-4" defer></script>
+  <link rel="stylesheet" href="styles.css?v=screening-room-6" />
+  <script src="localization.js?v=screening-room-6" defer></script>
   <script src="gallery.js?v=screening-room-4" defer></script>
 </head>
 <body>
@@ -80,6 +80,13 @@
           </span>
           <span class="poster-caption" data-i18n="projects.heavyWake.title"></span>
         </button></li>
+        <li><button class="poster" type="button" aria-expanded="false" aria-controls="project-igrasanihtdmpfaai" data-i18n-attr="aria-label:projects.lecture.title">
+          <span class="poster-art poster-lecture" aria-hidden="true">
+            <img src="assets/projects/lecture-hall.webp" width="1920" height="1080" alt="" />
+            <b class="lecture-wordmark" data-i18n="projects.lecture.capsuleTitle"></b>
+          </span>
+          <span class="poster-caption" data-i18n="projects.lecture.caption"></span>
+        </button></li>
         <li><button class="poster" type="button" aria-expanded="false" aria-controls="project-uberdose">
           <span class="poster-art" aria-hidden="true">
             <img src="assets/projects/uberdose.jpg" width="840" height="351" alt="" />
@@ -116,6 +123,14 @@
           <p data-i18n="projects.heavyWake.description"></p>
           <p class="facts" data-i18n="projects.heavyWake.state"></p>
           <a class="store-link" href="https://store.steampowered.com/app/4235660/Heavy_Wake/" target="_blank" rel="noreferrer" data-i18n="projects.heavyWake.action" data-i18n-attr="aria-label:projects.heavyWake.ariaLabel"></a>
+        </div>
+      </article>
+      <article id="project-igrasanihtdmpfaai" class="detail detail-lecture" aria-labelledby="project-title-lecture" tabindex="-1" hidden>
+        <img class="detail-image" src="assets/projects/lecture-hall.webp" width="1920" height="1080" loading="lazy" alt="" data-i18n-attr="alt:projects.lecture.artAlt" />
+        <div>
+          <h3 id="project-title-lecture" data-i18n="projects.lecture.title"></h3>
+          <p data-i18n="projects.lecture.description"></p>
+          <p class="facts"><span data-i18n="projects.lecture.technology"></span> <span data-i18n-attr="data-separator:projects.labels.separator" data-i18n="projects.lecture.controls"></span></p>
         </div>
       </article>
       <article id="project-uberdose" class="detail detail-dose" aria-labelledby="project-title-uberdose" tabindex="-1" hidden>

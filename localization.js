@@ -110,8 +110,19 @@
           ariaLabel: "Heavy Wake project reference on Steam",
           artAlt: "Heavy Wake official game artwork",
         },
-        uberDose: {
+        lecture: {
           number: "04",
+          title: "I Got Reincarnated as Superman and Now I Have to Defend My Professor from an Alien Invasion",
+          capsuleTitle: "IGRASANIHTDMPFAAI",
+          caption: "I Got Reincarnated as Superman…",
+          description:
+            "You’ve been reincarnated as Superman, and you still have to pay attention in class. In this eye-tracking game, watching the slides earns points. Glance away to zap aliens before they reach your professor. Linger on a classmate’s video and your score drops. Then the slides start flying.",
+          technology: "Unity",
+          controls: "Tobii eye tracking or mouse",
+          artAlt: "Two green aliens flank the professor beneath a projected maths slide. The attention counter reads 68, and distracting videos play among the lecture hall seats.",
+        },
+        uberDose: {
+          number: "05",
           kicker: "Student project",
           title: "UBER//DOSE",
           description:

@@ -1,5 +1,9 @@
 # External source log
 
+## Eye-tracking game
+
+Roman supplied the 1920 × 1080 screenshot of the professor between two aliens. The website stores a lossless WebP copy in `assets/projects/lecture-hall.webp`. CSS crops and shades it on the shelf. The expanded entry displays the full frame and reuses the site's print grain for its chalkboard background.
+
 ## Cat Mafia portfolio feature
 
 - Both WebP stills come from the studio recording `Cat Mafia 2026-12-04 20-46-09.mp4`. Nacho appears at 00:40.50 and the pizzeria raid at 00:50.20. The crops omit the surrounding game interface.

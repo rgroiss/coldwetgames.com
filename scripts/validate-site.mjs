@@ -143,13 +143,14 @@ for (const key of [
   "projects.catMafia.description", "projects.catMafia.state", "projects.catMafia.qualifier",
   "projects.yourSuffering.description", "projects.yourSuffering.steamState",
   "projects.heavyWake.description", "projects.heavyWake.state",
+  "projects.lecture.description", "projects.lecture.capsuleTitle",
   "projects.uberDose.role", "projects.uberDose.context",
   "brand.byline", "about.intro", "footer.email",
 ]) {
   if (!textKeys.includes(key)) errors.push(`Required portfolio information is not displayed: ${key}`);
 }
 const projectTitles = [...html.matchAll(/<h3[^>]+data-i18n="([^"]+)"/g)].map(([, key]) => key);
-if (projectTitles.join(",") !== "projects.catMafia.title,projects.yourSuffering.title,projects.heavyWake.title,projects.uberDose.title") {
+if (projectTitles.join(",") !== "projects.catMafia.title,projects.yourSuffering.title,projects.heavyWake.title,projects.lecture.title,projects.uberDose.title") {
   errors.push("Game order or accessible project titles have changed.");
 }
 if (!html.includes('aria-pressed="false"') || !attributeKeys.includes("motion.label")) {
@@ -163,7 +164,7 @@ if (!html.includes('href="#project-cat-mafia"') || !attributeKeys.includes("proj
 }
 const disclosures = [...html.matchAll(/<button\b[^>]*aria-controls="(project-[^"]+)"/g)].map(([, id]) => id);
 const panels = [...html.matchAll(/<article\b[^>]*id="(project-[^"]+)"/g)].map(([, id]) => id);
-if (disclosures.length !== 4 || new Set(disclosures).size !== 4 || panels.join(",") !== disclosures.join(",")) {
+if (disclosures.length !== projectTitles.length || new Set(disclosures).size !== disclosures.length || panels.join(",") !== disclosures.join(",")) {
   errors.push("Each game poster must control its own project entry in catalogue order.");
 }
 const expandedPosters = [...html.matchAll(/<button\b(?=[^>]*aria-expanded="true")[^>]*aria-controls="(project-[^"]+)"/g)].map(([, id]) => id);
