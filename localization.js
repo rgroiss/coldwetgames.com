@@ -12,7 +12,7 @@
         siteName: "ColdWetGames",
         siteLabel: "ColdWetGames homepage",
         heading: "Digital Arts Portfolio",
-        intro: "Application preview for FH Upper Austria in Hagenberg",
+        intro: "Application for FH Upper Austria in Hagenberg",
         art3d: "3D Art",
         art2d: "2D Art",
         art3dContext: "Blender · First semester, MTD",
@@ -23,7 +23,7 @@
         },
         vvvv: {
           title: "vvvv",
-          heading: "vvvv (course in progress)",
+          context: "Course in progress",
           tidal: "Sound-Reactive Ring",
           tidalMedium: "3D scene",
           tidalLabel: "Sound-Reactive Ring, spheres rising and falling to music",
@@ -57,6 +57,7 @@
           close: "Close image",
           previous: "Previous image",
           next: "Next image",
+          position: "{current} of {total}",
         },
         workNames: {
           arrival: "Fyodor Arrives at the Island",
@@ -169,7 +170,6 @@
           gambleAlt: "Two dice tumble inside a frame that shifts from orange to blue.",
           soulfireAlt: "A raised green hand glows inside the white combat frame.",
         },
-        selectionStatus: "Work samples are being selected.",
         games: {
           heavyWake: {
             context: "MTD team project",

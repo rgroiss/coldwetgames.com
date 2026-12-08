@@ -3,15 +3,15 @@
 .art-jumps a:hover { color: var(--ink); }
 
 .drawing-collection {
-  --drawing-gap: clamp(.35rem, .75vw, .65rem);
+  --drawing-gap: var(--frame-gap);
   margin-top: clamp(4rem, 8vw, 7rem);
   display: grid;
   gap: clamp(3.2rem, 6vw, 5rem);
 }
 .drawing-collection h3 {
   margin: 0 0 clamp(.85rem, 2vw, 1.35rem);
-  font: 800 clamp(2.1rem, 4.5vw, 3.75rem)/.98 var(--display);
-  letter-spacing: -.025em;
+  font: 500 clamp(2rem, 3.8vw, 3.25rem)/1.04 var(--body);
+  letter-spacing: -.05em;
 }
 .study-group { margin-top: clamp(1.75rem, 3.6vw, 3rem); }
 .study-group:first-of-type { margin-top: .9rem; }
@@ -26,13 +26,10 @@
   gap: var(--drawing-gap);
   align-items: start;
 }
-.drawing-grid .render-link { min-width: 0; border-radius: .15rem; }
+.drawing-grid .render-link { min-width: 0; }
 .drawing-grid .render-link:focus-visible { z-index: 1; }
 .ink-dark {
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  padding: var(--drawing-gap);
-  background: url("../assets/textures/print-grain.png"), linear-gradient(120deg, #1d2022, #141318 68%, #252025);
-  border-radius: .3rem;
 }
 .ink-dark > :first-child { grid-column: span 2; grid-row: span 2; }
 .ink-light { grid-template-columns: repeat(3, minmax(0, 1fr)); }
