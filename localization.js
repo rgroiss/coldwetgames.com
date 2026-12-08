@@ -6,6 +6,20 @@
         description:
           "Personal portfolio of Roman Groiss, a game developer from Austria. Selected games, student projects and development work.",
       },
+      application: {
+        title: "Roman Groiss – Digital Arts Portfolio",
+        description: "Digital Arts application portfolio for FH Upper Austria in Hagenberg.",
+        siteName: "ColdWetGames",
+        siteLabel: "ColdWetGames homepage",
+        heading: "Digital Arts Portfolio",
+        intro: "Application preview for FH Upper Austria in Hagenberg",
+        art3d: "3D Art",
+        art2d: "2D Art",
+        gamesIntro: "Case studies with my contributions, production work and gameplay excerpts.",
+        art3dIntro: "Modeling, props and environments.",
+        art2dIntro: "Character design, anatomy studies and digital drawing.",
+        selectionStatus: "Work samples are being selected.",
+      },
       accessibility: {
         skipToWork: "Skip to selected work",
       },
