@@ -8,57 +8,39 @@
   <title data-i18n="application.title">Roman Groiss – Digital Arts Portfolio</title>
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../styles.css?v=screening-room-8">
-  <link rel="stylesheet" href="styles.css?v=9">
-  <link rel="stylesheet" href="heavy-wake.css?v=6">
-  <link rel="stylesheet" href="drawings.css?v=4">
-  <script src="../localization.js?v=application-portfolio-15" defer></script>
-  <script src="section-nav.js?v=1" defer></script>
-  <script src="render-viewer.js?v=5" defer></script>
+  <link rel="stylesheet" href="styles.css?v=8">
+  <link rel="stylesheet" href="heavy-wake.css?v=5">
+  <link rel="stylesheet" href="drawings.css?v=3">
+  <script src="../localization.js?v=application-portfolio-14" defer></script>
+  <script src="render-viewer.js?v=4" defer></script>
   <script src="heavy-wake.js?v=1" defer></script>
 </head>
-<body id="top">
-  <a class="skip-link" href="#games" data-i18n="accessibility.skipToWork"></a>
-  <header class="folio-bar">
-    <div class="folio-bar-inner wrap">
-      <a class="brand" href="../" data-i18n-attr="aria-label:application.siteLabel" data-i18n="application.siteName"></a>
-      <nav data-i18n-attr="aria-label:navigation.label">
-        <a href="#games" data-i18n="navigation.work"></a>
-        <a href="#3d-art" data-i18n="application.art3d"></a>
-        <a href="#2d-art" data-i18n="application.art2d"></a>
-        <a href="#vvvv" data-i18n="application.vvvv.title"></a>
-        <a href="#photography" data-i18n="application.photography.nav"></a>
-      </nav>
-    </div>
+<body>
+  <a class="skip-link" href="#work" data-i18n="accessibility.skipToWork"></a>
+  <header class="masthead wrap">
+    <a class="brand" href="../" data-i18n-attr="aria-label:application.siteLabel" data-i18n="application.siteName"></a>
+    <nav aria-label="" data-i18n-attr="aria-label:navigation.label">
+      <a href="#games" data-i18n="navigation.work"></a>
+      <a href="#3d-art" data-i18n="application.art3d"></a>
+      <a href="#2d-art" data-i18n="application.art2d"></a>
+      <a href="#vvvv" data-i18n="application.vvvv.title"></a>
+      <a href="#photography" data-i18n="application.photography.nav"></a>
+    </nav>
   </header>
 
   <main class="wrap" id="work">
     <header class="intro">
-      <div class="intro-copy">
-        <p class="name" data-i18n="brand.headerName"></p>
-        <h1 data-i18n="application.heading"></h1>
-        <p class="program" data-i18n="application.intro"></p>
-      </div>
-      <a class="cover-work" href="#drawing-dark-title">
-        <img src="drawings/teal-768.webp" srcset="drawings/teal-768.webp 768w, drawings/teal.webp 2160w"
-             sizes="(max-width: 36rem) 90vw, (max-width: 72rem) 43vw, 31rem" width="2160" height="2160"
-             fetchpriority="high" alt="" data-i18n-attr="alt:application.drawings.tealAlt">
-        <span class="cover-caption">
-          <span data-i18n="application.workNames.teal"></span>
-          <span data-i18n="application.drawings.figures"></span>
-        </span>
-      </a>
+      <p class="name" data-i18n="brand.headerName"></p>
+      <h1 data-i18n="application.heading"></h1>
+      <p class="program" data-i18n="application.intro"></p>
+      <p class="selection-status" data-i18n="application.selectionStatus"></p>
     </header>
 
     <section class="games" id="games" aria-labelledby="games-title">
-      <header class="art-heading">
-        <h2 id="games-title" data-i18n="navigation.work"></h2>
-      </header>
+      <h2 id="games-title" data-i18n="navigation.work"></h2>
       <div class="game-stack">
-        <article class="game-card game-lead" id="heavy-wake" aria-labelledby="heavy-wake-title">
-          <picture class="game-art">
-            <source media="(max-width: 42rem)" srcset="../assets/projects/heavy-wake-steam-header.jpg" width="460" height="215">
-            <img src="../assets/projects/heavy-wake-logo.png" width="640" height="360" alt="" decoding="async" data-i18n-attr="alt:projects.heavyWake.artAlt">
-          </picture>
+        <article class="detail detail-wake game-card" id="heavy-wake" aria-labelledby="heavy-wake-title">
+          <img class="detail-image" src="../assets/projects/heavy-wake-steam-header.jpg" width="460" height="215" alt="" decoding="async" data-i18n-attr="alt:projects.heavyWake.artAlt">
           <div class="game-copy">
             <h3 id="heavy-wake-title" data-i18n="projects.heavyWake.title"></h3>
             <p data-i18n="application.games.heavyWake.description"></p>
@@ -70,14 +52,13 @@
               <h4 data-i18n="projects.labels.role"></h4>
               <p data-i18n="application.games.heavyWake.contribution"></p>
             </div>
-            <div class="game-links">
-              <a href="https://store.steampowered.com/app/4235660/Heavy_Wake/" data-i18n="projects.heavyWake.action" data-i18n-attr="aria-label:projects.heavyWake.ariaLabel"></a>
-              <a href="#heavy-wake-art" data-i18n="application.wake.artLink"></a>
-            </div>
+            <a class="store-link" href="https://store.steampowered.com/app/4235660/Heavy_Wake/" data-i18n="projects.heavyWake.action" data-i18n-attr="aria-label:projects.heavyWake.ariaLabel"></a>
+            <a class="wake-case-link" href="#heavy-wake-art" data-i18n="application.wake.artLink"></a>
           </div>
         </article>
 
-        <article class="game-card" id="your-suffering" aria-labelledby="your-suffering-title">
+        <article class="detail detail-hell game-card" id="your-suffering" aria-labelledby="your-suffering-title">
+          <div class="lava-field" aria-hidden="true"></div>
           <img class="detail-image" src="../assets/projects/ysiitu-steam-header-a04dc0e0.jpg" width="460" height="215" alt="" loading="lazy" decoding="async" data-i18n-attr="alt:projects.yourSuffering.steamArtAlt">
           <div class="game-copy">
             <h3 id="your-suffering-title" data-i18n="projects.yourSuffering.title"></h3>
@@ -94,7 +75,7 @@
           </div>
         </article>
 
-        <article class="game-card" id="uberdose" aria-labelledby="uberdose-title">
+        <article class="detail detail-dose game-card" id="uberdose" aria-labelledby="uberdose-title">
           <img class="detail-image" src="../assets/projects/uberdose.jpg" width="840" height="351" alt="" loading="lazy" decoding="async" data-i18n-attr="alt:projects.uberDose.artAlt">
           <div class="game-copy">
             <h3 id="uberdose-title" data-i18n="projects.uberDose.title"></h3>
@@ -108,7 +89,7 @@
           </div>
         </article>
 
-        <article class="game-card" id="eye-tracking" aria-labelledby="eye-tracking-title">
+        <article class="detail detail-lecture game-card" id="eye-tracking" aria-labelledby="eye-tracking-title">
           <img class="detail-image" src="../assets/projects/lecture-hall.webp" width="1920" height="1080" alt="" loading="lazy" decoding="async" data-i18n-attr="alt:projects.lecture.artAlt">
           <div class="game-copy">
             <h3 id="eye-tracking-title" data-i18n="projects.lecture.title"></h3>
@@ -124,19 +105,23 @@
           </div>
         </article>
 
-        <article class="game-card" id="cat-mafia" aria-labelledby="cat-mafia-title">
-          <img class="detail-image" src="../assets/projects/cat-mafia-pizzeria.webp" width="1078" height="675" alt="" loading="lazy" decoding="async" data-i18n-attr="alt:projects.catMafia.raidAlt">
+        <article class="detail detail-cat cat-sketch game-card" id="cat-mafia" aria-labelledby="cat-mafia-title">
+          <img class="detail-image cat-sketch" src="../assets/projects/cat-mafia-pizzeria.webp" width="1078" height="675" alt="" loading="lazy" decoding="async" data-i18n-attr="alt:projects.catMafia.raidAlt">
           <div class="game-copy">
-            <h3 id="cat-mafia-title" data-i18n="projects.catMafia.title"></h3>
-            <p class="working-title" data-i18n="projects.catMafia.qualifier"></p>
-            <p data-i18n="projects.catMafia.description"></p>
-            <p class="facts">
-              <span data-i18n="projects.catMafia.technology"></span>
-              <span data-i18n-attr="data-separator:projects.labels.separator" data-i18n="projects.catMafia.state"></span>
-            </p>
-            <div class="game-contribution">
-              <h4 data-i18n="projects.labels.role"></h4>
-              <p data-i18n="application.games.catMafia.contribution"></p>
+            <div class="cat-heading">
+              <h3 id="cat-mafia-title" data-i18n="projects.catMafia.title"></h3>
+              <p class="working-title" data-i18n="projects.catMafia.qualifier"></p>
+            </div>
+            <div class="cat-description cat-sketch">
+              <p data-i18n="projects.catMafia.description"></p>
+              <p class="facts">
+                <span data-i18n="projects.catMafia.technology"></span>
+                <span data-i18n-attr="data-separator:projects.labels.separator" data-i18n="projects.catMafia.state"></span>
+              </p>
+              <div class="game-contribution">
+                <h4 data-i18n="projects.labels.role"></h4>
+                <p data-i18n="application.games.catMafia.contribution"></p>
+              </div>
             </div>
           </div>
         </article>
@@ -533,8 +518,7 @@
 
     <section class="vvvv-gallery" id="vvvv" aria-labelledby="vvvv-title">
       <header class="art-heading">
-        <h2 id="vvvv-title" data-i18n="application.vvvv.title"></h2>
-        <p data-i18n="application.vvvv.context"></p>
+        <h2 id="vvvv-title" data-i18n="application.vvvv.heading"></h2>
       </header>
       <div class="vvvv-studies">
         <figure>
@@ -558,19 +542,14 @@
       </div>
     </section>
 
-    <section class="photography" id="photography" aria-labelledby="photo-heading" data-image-gallery>
-      <header class="art-heading">
-        <h2 id="photo-heading" data-i18n="application.photography.nav"></h2>
-      </header>
-      <figure>
-        <a class="render-link" href="photography/frozen-spring-2400.webp" aria-labelledby="photo-title">
-          <img src="photography/frozen-spring-960.webp"
-               srcset="photography/frozen-spring-960.webp 960w, photography/frozen-spring-2400.webp 2400w"
-               sizes="(max-width: 60rem) 90vw, 54rem" width="2400" height="1600"
-               loading="lazy" decoding="async" alt="" data-i18n-attr="alt:application.photography.alt">
-        </a>
-        <figcaption id="photo-title" data-i18n="application.photography.title"></figcaption>
-      </figure>
+    <section class="photography" id="photography" aria-labelledby="photo-title" data-image-gallery>
+      <a class="render-link" href="photography/frozen-spring-2400.webp" aria-labelledby="photo-title">
+        <img src="photography/frozen-spring-960.webp"
+             srcset="photography/frozen-spring-960.webp 960w, photography/frozen-spring-2400.webp 2400w"
+             sizes="(max-width: 60rem) 90vw, 54rem" width="2400" height="1600"
+             loading="lazy" decoding="async" alt="" data-i18n-attr="alt:application.photography.alt">
+      </a>
+      <h2 id="photo-title" data-i18n="application.photography.title"></h2>
     </section>
 
     <dialog class="render-viewer" aria-labelledby="viewer-title">
@@ -580,15 +559,10 @@
       </div>
       <img class="viewer-image" alt="">
       <div class="viewer-footer">
-        <span class="viewer-position" data-i18n-attr="data-format:application.renders.position"></span>
         <button type="button" class="viewer-control viewer-prev" data-i18n-attr="aria-label:application.renders.previous"></button>
         <button type="button" class="viewer-control viewer-next" data-i18n-attr="aria-label:application.renders.next"></button>
       </div>
     </dialog>
   </main>
-  <footer class="folio-footer wrap">
-    <span data-i18n="brand.headerName"></span>
-    <a href="#top" data-i18n="footer.backToTop"></a>
-  </footer>
 </body>
 </html>

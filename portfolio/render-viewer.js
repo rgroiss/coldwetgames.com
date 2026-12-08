@@ -5,8 +5,6 @@
   const galleries = document.querySelectorAll('[data-image-gallery]');
   const image = viewer.querySelector('.viewer-image');
   const title = viewer.querySelector('#viewer-title');
-  const position = viewer.querySelector('.viewer-position');
-  const numbers = new Intl.NumberFormat(document.documentElement.lang);
   let current = 0;
   let links = [];
 
@@ -17,9 +15,6 @@
     title.textContent = link.getAttribute('aria-label') || document.getElementById(labelId).textContent;
     image.alt = link.querySelector('img')?.alt || '';
     image.src = link.href;
-    position.textContent = position.dataset.format
-      .replace('{current}', numbers.format(current + 1))
-      .replace('{total}', numbers.format(links.length));
   }
 
   galleries.forEach(gallery => {
