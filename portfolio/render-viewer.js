@@ -2,11 +2,12 @@
   const viewer = document.querySelector('.render-viewer');
   if (typeof viewer?.showModal !== 'function') return;
 
-  const links = [...document.querySelectorAll('.render-gallery .render-link')];
+  const galleries = document.querySelectorAll('[data-image-gallery]');
   const image = viewer.querySelector('.viewer-image');
   const title = viewer.querySelector('#viewer-title');
   const description = viewer.querySelector('.viewer-description');
   let current = 0;
+  let links = [];
 
   function show(index) {
     current = (index + links.length) % links.length;
@@ -17,13 +18,18 @@
     image.src = link.href;
   }
 
-  links.forEach((link, index) => {
-    link.setAttribute('aria-haspopup', 'dialog');
-    link.addEventListener('click', event => {
-      if (event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-      event.preventDefault();
-      show(index);
-      viewer.showModal();
+  galleries.forEach(gallery => {
+    const items = [...gallery.querySelectorAll('.render-link')];
+    items.forEach((link, index) => {
+      link.setAttribute('aria-haspopup', 'dialog');
+      link.addEventListener('click', event => {
+        if (event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        links = items;
+        viewer.dataset.matte = gallery.dataset.imageGallery;
+        show(index);
+        viewer.showModal();
+      });
     });
   });
 
