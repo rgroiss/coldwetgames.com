@@ -8,7 +8,7 @@
   <title data-i18n="application.title">Roman Groiss – Digital Arts Portfolio</title>
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../styles.css?v=screening-room-8">
-  <link rel="stylesheet" href="styles.css?v=10">
+  <link rel="stylesheet" href="styles.css?v=11">
   <link rel="stylesheet" href="heavy-wake.css?v=5">
   <link rel="stylesheet" href="drawings.css?v=3">
   <script src="../localization.js?v=application-portfolio-16" defer></script>
@@ -28,8 +28,8 @@
     </nav>
   </header>
 
-  <main class="wrap" id="work">
-    <header class="intro">
+  <main id="work">
+    <header class="intro wrap">
       <div class="intro-copy">
         <p class="name" data-i18n="brand.headerName"></p>
         <h1 data-i18n="application.heading"></h1>
@@ -47,8 +47,8 @@
     </header>
 
     <section class="games" id="games" aria-labelledby="games-title">
-      <h2 id="games-title" data-i18n="navigation.work"></h2>
-      <div class="game-stack">
+      <h2 class="wrap" id="games-title" data-i18n="navigation.work"></h2>
+      <div class="game-stack wrap">
         <article class="detail detail-wake game-card" id="heavy-wake" aria-labelledby="heavy-wake-title">
           <img class="detail-image" src="../assets/projects/heavy-wake-steam-header.jpg" width="460" height="215" alt="" decoding="async" data-i18n-attr="alt:projects.heavyWake.artAlt">
           <div class="game-copy">
@@ -138,7 +138,7 @@
       </div>
     </section>
 
-    <section class="render-gallery" id="3d-art" aria-labelledby="3d-title" data-image-gallery>
+    <section class="render-gallery wrap" id="3d-art" aria-labelledby="3d-title" data-image-gallery>
       <header class="art-heading">
         <h2 id="3d-title" data-i18n="application.art3d"></h2>
         <p data-i18n="application.art3dContext"></p>
@@ -225,7 +225,7 @@
       </div>
     </section>
 
-    <section class="drawing-section" id="2d-art" aria-labelledby="2d-title">
+    <section class="drawing-section wrap" id="2d-art" aria-labelledby="2d-title">
       <header class="art-heading wake-heading">
         <h2 id="2d-title" data-i18n="application.art2d"></h2>
         <div class="art-jumps">
@@ -526,7 +526,7 @@
       </div>
     </section>
 
-    <section class="vvvv-gallery" id="vvvv" aria-labelledby="vvvv-title">
+    <section class="vvvv-gallery wrap" id="vvvv" aria-labelledby="vvvv-title">
       <header class="art-heading">
         <h2 id="vvvv-title" data-i18n="application.vvvv.heading"></h2>
       </header>
@@ -552,7 +552,7 @@
       </div>
     </section>
 
-    <section class="photography" id="photography" aria-labelledby="photo-title" data-image-gallery>
+    <section class="photography wrap" id="photography" aria-labelledby="photo-title" data-image-gallery>
       <a class="render-link" href="photography/frozen-spring-2400.webp" aria-labelledby="photo-title">
         <img src="photography/frozen-spring-960.webp"
              srcset="photography/frozen-spring-960.webp 960w, photography/frozen-spring-2400.webp 2400w"
