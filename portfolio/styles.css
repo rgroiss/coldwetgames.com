@@ -93,7 +93,7 @@ h2 { font-size: clamp(2rem, 6vw, 3.5rem); }
 .game-card .game-copy { grid-area: copy; min-width: 0; }
 .game-card .store-link { margin-top: .25rem; }
 .game-card .working-title { color: var(--accent); }
-.game-card .cat-heading + p { margin-top: .7rem; }
+.game-card .cat-heading + .cat-description { margin-top: .7rem; }
 
 @media (width > 740px) {
   .game-card:nth-child(even) {

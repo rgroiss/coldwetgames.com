@@ -161,7 +161,7 @@
             description:
               "A dark-fantasy deckbuilding RPG. Recruit companions and fight tactical card battles as Fyodor searches a cursed island for a cure for his people.",
             contribution:
-              "I directed the project, worked on game design and combat development, and created character and monster art, including Fyodor’s design.",
+              "I was Heavy Wake’s main developer and implemented most of the game. I also directed the project, worked on game design, and created character and monster art, including Fyodor.",
           },
           yourSuffering: {
             contribution: "I made the game solo, writing all the code and creating all the art.",
