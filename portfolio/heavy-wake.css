@@ -14,7 +14,7 @@
 }
 .wake-art figure, .wake-art h4, .wake-art h5 { min-width: 0; margin: 0; }
 .wake-art h4, .wake-art h5 {
-  font: 800 clamp(1.8rem, 3.8vw, 3.1rem)/1 var(--display);
+  font-size: clamp(1.8rem, 3.8vw, 3.1rem);
   letter-spacing: -.025em;
 }
 .wake-art .render-link { border-radius: 0; }
@@ -27,16 +27,12 @@
 }
 .wake-folio-head h3 {
   color: var(--aqua);
-  font: 800 clamp(1.05rem, 1.8vw, 1.35rem)/1.1 var(--display);
-  text-transform: uppercase;
-  letter-spacing: .06em;
+  font-size: clamp(1.05rem, 1.8vw, 1.35rem);
 }
 .wake-folio-title { display: flex; flex-wrap: wrap; align-items: baseline; gap: .15rem 1.15rem; }
 .wake-folio-title h4 {
   font-size: clamp(3.2rem, 6.4vw, 5.2rem);
-  text-transform: uppercase;
   color: #fff;
-  text-shadow: -.04em .04em #110a26;
 }
 .wake-folio-title p { margin: 0; color: #ded8f3; font-weight: 500; }
 .wake-sheets { display: grid; grid-template-columns: 2fr 1fr; align-items: start; }

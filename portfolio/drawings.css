@@ -10,14 +10,15 @@
 }
 .drawing-collection h3 {
   margin: 0 0 clamp(.85rem, 2vw, 1.35rem);
-  font: 800 clamp(2.1rem, 4.5vw, 3.75rem)/.98 var(--display);
+  font-size: clamp(2.1rem, 4.5vw, 3.75rem);
   letter-spacing: -.025em;
 }
 .study-group { margin-top: clamp(1.75rem, 3.6vw, 3rem); }
 .study-group:first-of-type { margin-top: .9rem; }
 .study-group h4 {
   margin: 0 0 .55rem;
-  font: 600 clamp(.93rem, 1.6vw, 1.1rem)/1.4 var(--body);
+  font-size: clamp(.93rem, 1.6vw, 1.1rem);
+  line-height: 1.4;
   color: var(--muted);
 }
 .drawing-grid {
