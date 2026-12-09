@@ -259,7 +259,7 @@
           technology: "Godot",
           hook: "Guide a horde of cats with a laser pointer. Smash for cash.",
           description:
-            "Giuseppe missed another payment. Guide a crew of cats through his pizzeria with a laser pointer. Every smashed plate or table earns Credits for new recruits and upgrades back at the lair.",
+            "You collect debts for the mafia with a laser pointer and a crew of cats. Sweep the red dot from table to table in Giuseppe’s pizzeria and the cats chase it, sending plates flying. The more they smash, the more Credits you earn for recruits and upgrades.",
           portraitCaption: "Nacho",
           portraitAlt: "Nacho, an orange tabby with green eyes, sitting on his perch in the lair.",
           raidCaption: "Pizzeria raid",
