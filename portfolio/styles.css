@@ -50,8 +50,8 @@ a { color: inherit; text-decoration: none; }
 
 .intro {
   display: grid;
-  grid-template-columns: min(34%, 21rem) minmax(0, 1fr);
-  grid-template-areas: "portrait copy";
+  grid-template-columns: minmax(0, max-content) min(34%, 21rem);
+  grid-template-areas: "copy portrait";
   align-items: center;
   gap: clamp(1.5rem, 4vw, 3.5rem);
   padding-block: clamp(1.5rem, 3.5vw, 3rem) clamp(.75rem, 2vw, 1.75rem);
@@ -68,7 +68,7 @@ h1, h2 {
 }
 
 .intro h1 {
-  max-width: 9ch;
+  max-width: 4.6em;
   margin-block: .8rem 1.2rem;
   font: italic 400 clamp(2.5rem, 8vw, 6.75rem)/.98 Georgia, "Times New Roman", serif;
   letter-spacing: -.055em;
@@ -86,8 +86,8 @@ h1, h2 {
 
 @media (max-width: 38rem) {
   .intro {
-    grid-template-columns: min(31%, 9rem) minmax(0, 1fr);
-    grid-template-areas: "portrait name" "portrait title" "program program";
+    grid-template-columns: minmax(0, 1fr) min(31%, 9rem);
+    grid-template-areas: "name portrait" "title portrait" "program program";
     gap: .45rem clamp(.85rem, 4vw, 1.5rem);
   }
   .intro-copy { display: contents; }
@@ -119,6 +119,7 @@ h2 { font-size: clamp(2rem, 6vw, 3.5rem); }
 }
 
 .game-card .detail-image { grid-area: art; border-radius: .35rem; }
+.game-card .detail-image > img { width: 100%; border-radius: inherit; }
 .game-card.detail-wake .detail-image { max-width: 28.75rem; }
 .game-card .game-copy { grid-area: copy; min-width: 0; }
 .game-card .store-link { margin-top: .25rem; }
